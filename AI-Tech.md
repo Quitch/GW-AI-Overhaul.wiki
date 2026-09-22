@@ -15,7 +15,7 @@ An enemy holds one buff for every two systems of distance from your start, less 
 | Health increased           | Units ×1.5 health; commanders ×2                                                       |
 | Speed increased            | Mobile units ×1.5 speed; commanders ×2; Foundation air ×1.25                           |
 | Build faster               | Build arms build 50% faster for the same energy                                        |
-| Combat units enhanced      | Speed ×1.5 (commanders ×3), plus Damage increased and Health increased together        |
+| Combat units enhanced      | Speed ×1.5 (commanders ×3), plus Damage and Health increased together                  |
 | Factory cooldown decreased | The pause between factory builds ×0.5                                                  |
 | Your technology bonuses    | The Guardians only: every card you hold, turned against you (see [Loadouts](Loadouts)) |
 
