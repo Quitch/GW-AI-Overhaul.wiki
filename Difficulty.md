@@ -8,16 +8,16 @@ The Difficulty dropdown's tooltip gives a one-line guide to each:
 
 | Badge                               | Tier     | Who it is for                 |
 | ----------------------------------- | -------- | ----------------------------- |
-| ![Beginner](images/-1_beginner.png) | Beginner | you completed the tutorial    |
-| ![Casual](images/0_casual.png)      | Casual   | you have some hours in PA     |
-| ![Iron](images/1_iron.png)          | Iron     | you no longer turtle          |
-| ![Bronze](images/2_bronze.png)      | Bronze   | you beat vanilla Galactic War |
-| ![Silver](images/3_silver.png)      | Silver   | you beat the skirmish AI      |
-| ![Gold](images/4_gold.png)          | Gold     | you beat the Queller AI mod   |
-| ![Platinum](images/5_platinum.png)  | Platinum | one enemy is no challenge     |
-| ![Diamond](images/6_diamond.png)    | Diamond  | your loadouts are OP          |
-| ![Uber](images/7_uber.png)          | Uber     | you hate winning              |
-| ![Custom](images/8_custom.png)      | Custom   | create your own challenge     |
+| ![Beginner](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/-1_beginner.png) | Beginner | you completed the tutorial    |
+| ![Casual](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/0_casual.png)      | Casual   | you have some hours in PA     |
+| ![Iron](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/1_iron.png)          | Iron     | you no longer turtle          |
+| ![Bronze](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/2_bronze.png)      | Bronze   | you beat vanilla Galactic War |
+| ![Silver](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/3_silver.png)      | Silver   | you beat the skirmish AI      |
+| ![Gold](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/4_gold.png)          | Gold     | you beat the Queller AI mod   |
+| ![Platinum](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/5_platinum.png)  | Platinum | one enemy is no challenge     |
+| ![Diamond](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/6_diamond.png)    | Diamond  | your loadouts are OP          |
+| ![Uber](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/7_uber.png)          | Uber     | you hate winning              |
+| ![Custom](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/8_custom.png)      | Custom   | create your own challenge     |
 
 ## What each tier sets
 

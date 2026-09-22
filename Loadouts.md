@@ -59,7 +59,7 @@ Paratrooper, Nomad, and Rapid Deployment depend on MLA units. They are dimmed fo
 
 ## The treasure planet and The Guardians
 
-![The Guardians](images/guardians.png)
+![The Guardians](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/guardians.png)
 
 Every war has exactly one treasure planet, always near the centre of the galaxy. It is defended by **The Guardians**: faction name "The Guardians", personality "Unknown", a Raptor Unicorn Commander, fighting as your race in white and pink. Their army is built from your own tech. Every card you hold is turned against you, and in co-op the Guardians hold every player's tech combined. Their Threat Level is three times what the tech alone would give, and their AI Tech line in [Planetary Intelligence](Planetary-Intelligence) reads "Your technology bonuses".
 

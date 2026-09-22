@@ -111,7 +111,7 @@ Each Anti- card doubles the damage you deal to one kind of target and halves the
 
 ## Protocols
 
-![Protocol icon](images/tech/protocol.png)
+![Protocol icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/protocol.png)
 
 A Protocol changes how your whole army plays. Protocols stack with each other, need nothing to be offered, and every one has weight 50. "Combat units" means every unit with a weapon.
 

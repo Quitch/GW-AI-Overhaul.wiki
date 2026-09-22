@@ -71,7 +71,7 @@ Each of the four base factions has seventeen named commanders, each with a fixed
 
 ## Cluster
 
-![Cluster](images/icon_faction_4.png)
+![Cluster](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon_faction_4.png)
 
 Cluster is this mod's own faction and needs TITANS. It has no named commanders. Instead it fields two kinds of leader, each with the same thirteen generic personalities plus Random:
 

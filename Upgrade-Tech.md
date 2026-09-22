@@ -11,7 +11,7 @@ An Upgrade Tech card changes how one unit works: a new weapon, a new ability, or
 
 ## Economy structures and factory costs
 
-![Economy icon](images/tech/storage_compression.png)
+![Economy icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/storage_compression.png)
 
 | Name                                  | Description                                                                                                                                       | Effect                                                                                                                                | Requires                 | Weight             |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------ |
@@ -29,7 +29,7 @@ An Upgrade Tech card changes how one unit works: a new weapon, a new ability, or
 
 ## Basic factories that build advanced units
 
-![Factory icon](images/tech/vehicle_factory.png)
+![Factory icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/vehicle_factory.png)
 
 Each of these lets a basic factory build the advanced units of its domain and adds those units to your inventory. None is offered while you hold Rapid Deployment Commander.
 
@@ -43,7 +43,7 @@ Each of these lets a basic factory build the advanced units of its domain and ad
 
 ## Fabricators
 
-![Fabricator icon](images/tech/metal.png)
+![Fabricator icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/metal.png)
 
 The four basic fabricator cards grant the advanced structures (Catalyst, Halley, Nuclear Missile Launcher, Anti-Nuke Launcher, Advanced Energy Plant, Advanced Metal Extractor, Advanced Radar, Radar Jamming Station, and Unit Cannon) and count as T2 access.
 
@@ -64,7 +64,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Bots
 
-![Bot icon](images/tech/bot_combat.png)
+![Bot icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/bot_combat.png)
 
 | Name                   | Description                                                                                                                                                           | Effect                                                                                                             | Requires  | Weight |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | --------- | ------ |
@@ -81,7 +81,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Vehicles
 
-![Vehicle icon](images/tech/vehicle.png)
+![Vehicle icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/vehicle.png)
 
 | Name                   | Description                                                                                                         | Effect                                                                                                   | Requires                                                            | Weight |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------ |
@@ -101,7 +101,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Air
 
-![Air icon](images/tech/combat_air.png)
+![Air icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/combat_air.png)
 
 | Name                     | Description                                                                                                           | Effect                                                                                           | Requires    | Weight |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ----------- | ------ |
@@ -119,7 +119,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Naval
 
-![Naval icon](images/tech/naval.png)
+![Naval icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/naval.png)
 
 | Name                                   | Description                                                                                                                                                                                      | Effect                                                                                                 | Requires                  | Weight |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------- | ------ |
@@ -138,7 +138,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Defences
 
-![Defence icon](images/tech/turret.png)
+![Defence icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/turret.png)
 
 | Name                                      | Description                                                                                                                                                    | Effect                                                                                                                                                                            | Requires                     | Weight |
 | ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------ |
@@ -154,7 +154,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Artillery and super weapons
 
-![Artillery icon](images/tech/artillery.png) ![Super weapon icon](images/tech/super_weapons.png)
+![Artillery icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/artillery.png) ![Super weapon icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/super_weapons.png)
 
 | Name                                  | Description                                                                                                                                              | Effect                                                             | Requires                 | Weight |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------ | ------ |
@@ -170,7 +170,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Intel
 
-![Intel icon](images/tech/intelligence_fabrication.png)
+![Intel icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/intelligence_fabrication.png)
 
 | Name                               | Description                                                                                    | Effect                                               | Requires                  | Weight |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------------------- | ------ |
@@ -181,7 +181,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Orbital
 
-![Orbital icon](images/tech/orbital.png) ![Orbital fighter icon](images/tech/orbital_fighter.png)
+![Orbital icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/orbital.png) ![Orbital fighter icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/orbital_fighter.png)
 
 | Name                                  | Description                                                                                                                                | Effect                                                                                        | Requires                 | Weight |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ------------------------ | ------ |
@@ -200,7 +200,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Titans
 
-![Titan icon](images/tech/enable_titans.png)
+![Titan icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/enable_titans.png)
 
 | Name                  | Description                                                                                                                                                                                             | Effect                                                                                             | Requires | Weight |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------- | ------ |
@@ -212,7 +212,7 @@ The four basic fabricator cards grant the advanced structures (Catalyst, Halley,
 
 ## Commander and Sub Commander
 
-![Commander icon](images/tech/commander.png)
+![Commander icon](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/tech/commander.png)
 
 These four are the only Upgrade Tech cards a non-MLA race can be dealt. They are described in full on [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech).
 

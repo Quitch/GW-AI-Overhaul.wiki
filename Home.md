@@ -1,6 +1,6 @@
 # Galactic War Overhaul
 
-![Galactic War Overhaul](images/icon.png)
+![Galactic War Overhaul](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon.png)
 
 Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.3.2 for players: what every setting, card, and faction does, in the game's own names and numbers.
 
