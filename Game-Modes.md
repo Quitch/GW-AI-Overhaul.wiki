@@ -13,7 +13,7 @@ Every enemy system that is not a boss system rolls each game mode separately, at
 
 Bounty value by tier: 0.5 on Beginner and Casual, 0.4 on Iron and Bronze, 0.3 on Silver and Gold, 0.2 on Platinum and Diamond, and 0.1 on Uber.
 
-Four cards force a mode on in every system for the rest of the war: Bounty Tech, Land Anywhere Tech, Sudden Death Tech, and Eradication Tech. See [Ammo and Protocol Tech](Ammo-and-Protocol-Tech).
+Four cards force a mode on in every system for the rest of the war: Bounty Tech, Land Anywhere Tech, Sudden Death Tech, and Eradication Tech. See [Stat Tech](Stat-Tech).
 
 ## FFA systems
 

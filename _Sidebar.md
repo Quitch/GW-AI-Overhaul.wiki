@@ -24,7 +24,6 @@
 - [Loadouts](Loadouts)
 - [Unlock Tech](Unlock-Tech)
 - [Stat Tech](Stat-Tech)
-- [Ammo and Protocol Tech](Ammo-and-Protocol-Tech)
 - [Upgrade Tech](Upgrade-Tech)
 - [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech)
 
