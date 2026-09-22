@@ -6,8 +6,8 @@ Nine named tiers and a Custom tier. Difficulty sets how strong the enemy is and 
 
 The Difficulty dropdown's tooltip gives a one-line guide to each:
 
-| Badge                               | Tier     | Who it is for                 |
-| ----------------------------------- | -------- | ----------------------------- |
+| Badge                                                                                            | Tier     | Who it is for                 |
+| ------------------------------------------------------------------------------------------------ | -------- | ----------------------------- |
 | ![Beginner](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/-1_beginner.png) | Beginner | you completed the tutorial    |
 | ![Casual](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/0_casual.png)      | Casual   | you have some hours in PA     |
 | ![Iron](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/1_iron.png)          | Iron     | you no longer turtle          |
@@ -49,7 +49,7 @@ The percentages are how often each [game mode](Game-Modes) or an allied Commande
 ### Reading the table
 
 - **Economy.** An enemy's economy is the starting economy plus the growth for every system it sits from your start, then varied by up to 10% either way. An economy of 1.0 is yours. At each distance where the reinforcement count ticks up, that system's economy drops back by one growth step, never more, and never below the starting economy, so a new army arrives with a little less to spend. Uber ignores all of this and gives every enemy a flat ×10.
-- **Reinforcements.** The number of armies in a system is the minimum plus one for every so many systems of distance. "Faster ramp" means the count climbs more steeply.
+- **Reinforcements.** The number of armies in a system is the minimum plus one for every so many systems of distance. With one player, "3" adds an army at distances 3, 6, 8, 11, and 13, about one every two and a half systems. "3, faster ramp" adds one at 3, 5, 7, 9, and 11, one every two systems. In co-op both the minimum and the rate are multiplied by the player count.
 - **AI tech.** An enemy holds one [AI Tech](AI-Tech) buff for every two systems of distance, less the tier's delay. Diamond and Uber start counting immediately.
 - **Bosses** use the economy and AI tech of the farthest system in the galaxy, whatever their own distance.
 
@@ -59,7 +59,7 @@ Named tiers are read afresh at every battle, so a balance update reaches a war a
 
 ## Sub Commanders
 
-Difficulty never touches your Sub Commanders. Each one has a normal economy, poor micro, expands slowly, and runs at most four basic and three advanced fabbers. The three cards that improve them are Sub Commander Tactics Tech, Sub Commander Fabber Tech, and Sub Commander Duplication Tech, described on [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech).
+Difficulty never touches your Sub Commanders. [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech#what-a-sub-commander-is) describes how they play and the three cards that improve them.
 
 ## Custom
 

@@ -8,29 +8,29 @@ An enemy holds one buff for every two systems of distance from your start, less 
 
 ## The buffs
 
-| Panel line                 | What it does                                                                           |
-| -------------------------- | -------------------------------------------------------------------------------------- |
-| Costs decreased            | Unit metal cost ×0.75                                                                  |
-| Damage increased           | Damage and splash ×1.25; weapons that draw energy use ×0.25 per shot                   |
-| Health increased           | Units ×1.5 health; commanders ×2                                                       |
-| Speed increased            | Mobile units ×1.5 speed; commanders ×2; Foundation air ×1.25                           |
-| Build faster               | Build arms build 50% faster for the same energy                                        |
-| Combat units enhanced      | Speed ×1.5 (commanders ×3), plus Damage and Health increased together                  |
-| Factory cooldown decreased | The pause between factory builds ×0.5                                                  |
-| Your technology bonuses    | The Guardians only: every card you hold, turned against you (see [Loadouts](Loadouts)) |
+| Panel line                 | What it does                                                                                                                     | Your nearest card                             |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| Costs decreased            | Metal cost ×0.75                                                                                                                 | Fabrication Tech                              |
+| Damage increased           | Damage and splash ×1.25. Some of the faction's weapons, and the Uber Cannon, need a quarter of the energy or ammunition per shot | Ammunition Tech, with Improved Energy Weapons |
+| Health increased           | Health ×1.5; commanders ×2                                                                                                       | Armor Tech                                    |
+| Speed increased            | Mobile units ×1.5 speed, but Foundation air ×1.25; commanders ×2                                                                 | Engine Tech                                   |
+| Build faster               | Build arms build 50% faster and draw half the energy                                                                             | Improved Fabricator Build Arms                |
+| Combat units enhanced      | Speed as Speed increased, but commanders ×3, plus Damage increased and Health increased together                                 | Combat Tech                                   |
+| Factory cooldown decreased | The pause between factory builds ×0.5                                                                                            | Cooldown Tech                                 |
+| Your technology bonuses    | The Guardians only: every card you hold, turned against you (see [Loadouts](Loadouts))                                           | Your whole inventory                          |
 
-Each line is the AI's equivalent of a card you can hold yourself: Fabrication Tech, Ammunition Tech, Armor Tech, Engine Tech, Efficiency Tech, Combat Tech, and Cooldown Tech.
+The AI versions reach only the units in the next section, so they are not identical to your cards.
 
 ## What each faction's tech reaches
 
 A buff is applied to the enemy commander and to the units its faction prefers.
 
-| Faction         | Units the buffs reach                                                                                                                                                                                                      |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Legonis Machina | Vehicles, vehicle factories, and the Ares                                                                                                                                                                                  |
-| Foundation      | Air and naval units and factories, the Zeus, and the Squall                                                                                                                                                                |
-| Synchronous     | Bots, bot factories, the Atlas, Lob, and Spark                                                                                                                                                                             |
-| Revenants       | Orbital units, the Helios, and the orbital and super weapon structures: Anchor, Anti-Nuke Launcher, Catalyst, Halley, Jig, Kessler, Nuclear Missile Launcher, Orbital Factory, Orbital Launcher, Umbrella, and Unit Cannon |
-| Cluster         | Every structure, plus the Ragnarok, Angel, and Colonel                                                                                                                                                                     |
+| Faction         | Units the buffs reach                                                                                                                                                                                                                        |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Legonis Machina | Vehicles, vehicle factories, and the Ares                                                                                                                                                                                                    |
+| Foundation      | Air and naval units and factories, the Zeus, and the Squall                                                                                                                                                                                  |
+| Synchronous     | Bots, bot factories, and the Atlas. The Lob's shots also cost less                                                                                                                                                                           |
+| Revenants       | Orbital units, the Helios, and the orbital and super weapon structures: Anchor, Anti-Nuke Launcher, Catalyst, Deep Space Radar, Halley, Jig, Kessler, Nuclear Missile Launcher, Orbital Factory, Orbital Launcher, Umbrella, and Unit Cannon |
+| Cluster         | Every structure, plus the Ragnarok, Angel, and Colonel                                                                                                                                                                                       |
 
 The commander is always included.

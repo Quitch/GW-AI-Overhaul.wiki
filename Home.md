@@ -2,7 +2,7 @@
 
 ![Galactic War Overhaul](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon.png)
 
-Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.3.2 for players: what every setting, card, and faction does, in the game's own names and numbers.
+Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.3.2, and the changes due in the next release, for players: what every setting, card, and faction does, in the game's own names and numbers.
 
 ## What the mod changes
 
@@ -25,27 +25,40 @@ Install the mod through the in-game [Community Mods](https://steamcommunity.com/
 
 ## Pages
 
-- Getting started: [Setting Up a War](Setting-Up-a-War)
+- Getting started: [Setting Up a War](Setting-Up-a-War), [Playing a War](Playing-a-War), [Glossary](Glossary)
 - Setting up a war: [Factions](Factions), [Difficulty](Difficulty), [AI Brains](AI-Brains), [Game Options](Game-Options)
 - Playing a war: [Planetary Intelligence](Planetary-Intelligence), [Game Modes](Game-Modes), [AI Tech](AI-Tech)
 - Tech cards: [Tech Cards](Tech-Cards), [Loadouts](Loadouts), [Unlock Tech](Unlock-Tech), [Stat Tech](Stat-Tech), [Upgrade Tech](Upgrade-Tech), [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech)
 - Co-op and races: [Co-op](Co-op), [Races and Add-ons](Races-and-Add-ons)
 - Help: [FAQ](FAQ)
-- Modding: [Modding API](Modding-API)
+
+## Faction and race
+
+Two words on this wiki are easy to confuse:
+
+- Your **faction** is the side you fight for: Legonis Machina, Foundation, Synchronous, Revenants, or Cluster. It decides who your enemies and allies are, where your Sub Commanders come from, and your colours. See [Factions](Factions).
+- Your **race** is the set of units you build: MLA, the base game's units, or Legion, Bugs, or Exiles from a server mod. See [Races and Add-ons](Races-and-Add-ons).
+
+Any faction can field any race, except that a Cluster player is always MLA. The [Glossary](Glossary) defines the other terms the wiki uses.
 
 ## Recommended mods
 
+Install these through Community Mods like GWO itself.
+
 - **Mod Translations**, which shows GWO's text in your language (see Translations below)
 - **Shared Systems for Galactic War**, which replaces generated systems with real maps
-- **AI Chat**
-- **Show AI Personality Names**
-- **Galactic War Server Mods**, which enables races and map packs
+- **[AI Chat](https://github.com/Quitch/ai-chat)**, whose AI allies report to you in team chat (type "report" for a status report)
+- **[Show AI Personality Names](https://github.com/Quitch/AI-Personality-Names)**, which shows each AI's personality in place of its name on the player list
+- **[Galactic War Server Mods](https://github.com/Quitch/GW-Server-Mods)**, which enables races and map packs
+- **[Bigger Galactic War](https://github.com/Quitch/Bigger-Galactic-War)**, which adds four larger galaxy sizes
 
 ## Supported unit mods
 
 Legion Expansion, Bugs Faction, Exiles Faction, Second Wave Expansion, Section 17 - Endgame Units, and Osmech. See [Races and Add-ons](Races-and-Add-ons).
 
 ## Incompatible mods
+
+These mods change the same Galactic War screens or unit files that GWO changes, so one of the two stops working. Old unit mods also break on the current version of PA.
 
 - Aurora Artillery
 - Challenge Levels for galactic war

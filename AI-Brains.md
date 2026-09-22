@@ -16,7 +16,24 @@ Queller does not use the faction production shares on [Factions](Factions). Inst
 
 ## Penchant
 
-Penchant is the Titans brain with a flavour added, shown after the personality name in [Planetary Intelligence](Planetary-Intelligence) and on the Sub Commander card. The flavours are Vanilla, Artillery, Fortress, All-terrain, Assault, Boomer, Heavy, Infernodier, Raider, Sniper, Nuker, Tactical, Platoon, and Minelayer.
+Penchant is the Titans brain with a flavour added, shown after the personality name in [Planetary Intelligence](Planetary-Intelligence) and on the Sub Commander card. A flavour adds extra units to what the personality builds, so an "Aggressive Artillery" commander attacks early and also builds artillery.
+
+| Flavour     | Favoured units                                                                                                                                                                                                                                    |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Vanilla     | None: the personality alone                                                                                                                                                                                                                       |
+| Artillery   | Pelter, Lob, Holkins, Catapult, and Unit Cannon                                                                                                                                                                                                   |
+| Fortress    | Single Laser Defense Tower, Laser Defense Tower, Advanced Laser Defense Tower, Galata Turret, Flak Cannon, Torpedo Launcher, Advanced Torpedo Launcher, Umbrella, Anti-Nuke Launcher, Pelter, Lob, and Catapult, plus everything Minelayer builds |
+| All-terrain | Dox, Slammer, Locusts, Drifter, and Kaiju                                                                                                                                                                                                         |
+| Assault     | Ant, Leveler, Dox, Slammer, Kestrel, Orca, Barracuda, Leviathan, and Kraken                                                                                                                                                                       |
+| Boomer      | Boom and Locusts                                                                                                                                                                                                                                  |
+| Heavy       | Inferno, Vanguard, Slammer, Spark, Mend, Wyrm, Horsefly, Angel, Orca, Leviathan, and Barnacle                                                                                                                                                     |
+| Infernodier | Grenadier, Gil-E, Bluehawk, Spark, Inferno, Vanguard, and Sheller                                                                                                                                                                                 |
+| Raider      | Stryker, Dox, Slammer, Boom, Locusts, Kestrel, Piranha, Kraken, and Typhoon                                                                                                                                                                       |
+| Sniper      | Grenadier, Gil-E, Bluehawk, Sheller, Drifter, Hornet, Orca, and Leviathan                                                                                                                                                                         |
+| Nuker       | Nuclear Missile Launcher                                                                                                                                                                                                                          |
+| Tactical    | Catapult, Flak Cannon, Bluehawk, Hornet, and Stingray                                                                                                                                                                                             |
+| Platoon     | No favoured units: it attacks in smaller numbers of larger armies                                                                                                                                                                                 |
+| Minelayer   | Land Mine and Stitch                                                                                                                                                                                                                              |
 
 ## Personalities
 
@@ -26,11 +43,11 @@ Every enemy commander and Sub Commander has a personality, shown in Planetary In
 
 | Personality   | Faction         | Behaviour                         |
 | ------------- | --------------- | --------------------------------- |
-| Armor         | Legonis Machina | Builds only vehicles              |
-| Roboticist    | Legonis Machina | Builds only bots                  |
-| Air Force     | Foundation      | Builds only air                   |
-| Navy          | Foundation      | Builds only naval                 |
-| Grunt         | Synchronous     | Builds only bots                  |
+| Armor         | Legonis Machina | Builds almost only vehicles       |
+| Roboticist    | Legonis Machina | Builds almost only bots           |
+| Air Force     | Foundation      | Builds almost only air            |
+| Navy          | Foundation      | Builds almost only naval          |
+| Grunt         | Synchronous     | Builds almost only bots           |
 | Dragoon       | Synchronous     | Mostly air, with the rest in bots |
 | Space Invader | Revenants       | Builds only orbital               |
 | Astronaut     | Revenants       | Half air and half orbital         |

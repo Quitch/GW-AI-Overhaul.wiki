@@ -6,9 +6,11 @@ Every feature of the mod works in co-op. One player hosts the war and the others
 
 The war belongs to the host. The host's mods, difficulty, options, and deck are the war's. Viewers join through Browse Games and play the host's war. The host's launch progress is mirrored to viewers.
 
+Every player should run GWO at the same version as the host. The mod does not check this, and a mismatch can show different information to different players.
+
 ## Loadouts and tech
 
-By default every player shares one inventory. Two lobby settings change that:
+By default every player shares one inventory. Two settings in the Co-op Campaign window on the war setup screen change that. The host chooses them when creating the war, and they cannot be changed afterwards:
 
 - **Separate loadout & tech** gives every player their own loadout, inventory, offers, Sub Commanders, star cards, and treasure planet offer. A viewer's reroll goes through the host, and viewers see "Host Choosing Tech" while the host decides.
 - **Separate races** lets every player pick their own race and commander when they choose their loadout. Its tooltip reads "Each player picks their own race when they choose their loadout. Requires Separate loadout & tech." It offers the races the war was created with that the host still runs, and is not available under the Cluster faction.
@@ -33,6 +35,10 @@ If more players join than the war was scaled for, victory badges are disabled fo
 ## The treasure planet
 
 Each player is judged on their own unlocks. With shared tech the host's offer is the war's; with separate tech each player receives their own. The Guardians hold every player's tech combined. See [Loadouts](Loadouts).
+
+## Leaving and rejoining
+
+A viewer who leaves keeps a copy of the war and can carry on with it alone. A viewer who rejoins picks up the war as it stands, and their Sub Commanders are kept for them. After a battle only the host can press Continue War; viewers wait for the host.
 
 ## War end
 

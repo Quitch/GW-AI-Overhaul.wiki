@@ -6,7 +6,7 @@ Many changes only apply to new wars. Difficulty tiers, AI tech, and personalitie
 
 ## Why am I seeing multiple Commanders for a single enemy army?
 
-Bosses and contesting factions use shared armies, so one army holds several Commanders. That gives it more build power and more lives, and lets it connect planets very quickly. See [Game Modes](Game-Modes).
+Bosses and contesting factions use shared armies, so one army holds several Commanders. See [Game Modes](Game-Modes#bosses-and-shared-armies).
 
 ## Why aren't awarded bounties showing on the player list?
 
@@ -16,9 +16,29 @@ Galactic War hides economy modifiers from the player list. The bounties are stil
 
 The war ends the moment the last boss falls, even while other enemy systems remain. There is no walk back through the galaxy. One exception: if the treasure planet still hides a loadout you have not unlocked, you are offered a chance to take it first. A defeated boss's systems pass to whichever faction was contesting them, and a system taken by a contesting faction falls when that faction's boss is defeated.
 
+## I lost a battle. What now?
+
+Without Hardcore you are moved back to the system you came from, with every card you held. Attack again when you are ready. With Hardcore the war is over. See [Playing a War](Playing-a-War#winning-and-losing-a-battle).
+
+## Why are my Sub Commanders weaker than the enemy?
+
+Sub Commanders ignore difficulty: they have a normal economy and play cautiously on every tier. Three cards make them better. See [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech#sub-commander-techs).
+
+## Can I change the difficulty during a war?
+
+No. The tier is chosen when the war is created. A balance update to a named tier does reach a war in progress.
+
+## Why is the game slow in big wars?
+
+The Queller brain, Epic and larger galaxies, and deep systems with many armies all need more CPU and RAM. Choose the Titans brain or a smaller galaxy on a slower PC.
+
+## Does GWO work without TITANS?
+
+No. GWO needs Planetary Annihilation: TITANS.
+
 ## Where do I find the seed?
 
-In the Galactic War Overhaul panel on the galaxy map (see [Planetary Intelligence](Planetary-Intelligence)). Enter it as the Seed Value when creating a new war to rebuild the same galaxy and enemies, provided the faction, difficulty, game options, and mods match. Planet names still vary.
+In the Galactic War Overhaul panel on the galaxy map. [Game Options](Game-Options#seeds) explains how to reuse it.
 
 ## What does the Hardcore menu do?
 

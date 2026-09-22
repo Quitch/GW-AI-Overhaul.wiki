@@ -73,7 +73,7 @@ Each of the four base factions has seventeen named commanders, each with a fixed
 
 ![Cluster](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon_faction_4.png)
 
-Cluster is this mod's own faction and needs TITANS. It has no named commanders. Instead it fields two kinds of leader, each with the same thirteen generic personalities plus Random:
+Cluster is this mod's own faction and needs TITANS. It has no named commanders. Instead it fields two kinds of leader, each with one of thirteen generic personalities (Uber, Fabber, Defender, Luddite, Technologist, Cautious, Aggressive, Rush, Turtle, Absurd, Factory, Swarm, and Economist) or Random:
 
 - **Worker**, an Angel that leads from the air.
 - **Security**, a Colonel that leads from the ground.

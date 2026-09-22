@@ -16,6 +16,10 @@ Select any enemy system on the galaxy map and the Planetary Intelligence panel t
 
 The treasure planet's panel carries its own text instead (see [Loadouts](Loadouts)). With the System Lore [game option](Game-Options) on, enemy systems also show one of the pre-release Galactic War histories.
 
+### Reading the Threat Level
+
+A Threat Level of 1 is about one enemy Commander with the same economy as you and no AI tech. A Threat Level of 3 is about three times that. Compare the Threat Levels of the systems you can reach, and remember that your loadout, cards, and Sub Commanders are not counted.
+
 ## The galaxy map
 
 - A system's star gains an **inner ring** in the colour of the ally fighting there, or of the first contesting faction.

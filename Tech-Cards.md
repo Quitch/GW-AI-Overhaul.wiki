@@ -19,7 +19,7 @@ The Techs dropdown on the war setup screen picks which cards a war can deal. Its
 - **Basic** is the base game's 56 cards, with their errors fixed.
 - **Galactic War Overhaul** is Basic plus everything this mod adds, plus three base-game cards the base game never dealt: Intelligence Fabrication Tech, Improved Intelligence Tech, and Improved Energy Weapons.
 
-Galactic War Overhaul is the default and the last deck you used is remembered. Other mods can add decks of their own (see [Modding API](Modding-API)).
+Galactic War Overhaul is the default and the last deck you used is remembered. Other mods can add cards, loadouts, and decks of their own. To make one, start from the [New Galactic War Cards](https://github.com/Quitch/New-GW-Cards) template.
 
 ## Offers
 
@@ -50,19 +50,21 @@ Every card the war could deal you goes into one pot with a **weight**. A card wi
 ### Terms used on the card pages
 
 - **Weight:** how often a card is offered relative to the other cards in the pot. Higher is more often.
-- **Near, moderate, and far:** how many jumps the system is from your starting system. Each card compares that distance against one of three thresholds, which grow with galaxy size. A system is "near" until it passes the card's threshold and "far" once it does; "moderate" sits between the moderate and far thresholds.
+- **Near, moderate, and far:** how many jumps the system is from your starting system, measured against the thresholds below for your galaxy size.
+  - A card with two weights, such as "60 near, 30 far", uses one threshold. The system is far when its distance is greater than that threshold, and near otherwise. Most such cards use the Near column.
+  - A card with three weights, such as "100 far, 50 moderate, 25 near", is far when its distance is greater than the Far column, moderate when it is greater than the Moderate column, and near otherwise.
 
-  | Galaxy     | Short | Moderate | Far |
-  | ---------- | ----- | -------- | --- |
-  | Small      | 3     | 3        | 4   |
-  | Medium     | 3     | 4        | 5   |
-  | Large      | 4     | 5        | 6   |
-  | Epic       | 5     | 6        | 7   |
-  | Uber       | 6     | 7        | 8   |
-  | Vast       | 7     | 8        | 10  |
-  | Gigantic   | 8     | 10       | 11  |
-  | Ridiculous | 9     | 11       | 12  |
-  | Marathon   | 10    | 12       | 13  |
+  | Galaxy     | Near | Moderate | Far |
+  | ---------- | ---- | -------- | --- |
+  | Small      | 3    | 3        | 4   |
+  | Medium     | 3    | 4        | 5   |
+  | Large      | 4    | 5        | 6   |
+  | Epic       | 5    | 6        | 7   |
+  | Uber       | 6    | 7        | 8   |
+  | Vast       | 7    | 8        | 10  |
+  | Gigantic   | 8    | 10       | 11  |
+  | Ridiculous | 9    | 11       | 12  |
+  | Marathon   | 10   | 12       | 13  |
 
   Vast, Gigantic, Ridiculous, and Marathon come from the Bigger Galactic War mod.
 
@@ -75,8 +77,8 @@ Every card the war could deal you goes into one pot with a **weight**. A card wi
 
 ## Races
 
-A war fought as Legion, Bugs, Exiles, or another race from a server mod deals cards by matching each card to that race's units of the same kind and tier. Three things are MLA only: Protocol: Kill-switch, Planetary Radar Tech, and every Upgrade Tech card except Commander Upgrade Tech and the three Sub Commander techs. The Paratrooper, Nomad, and Rapid Deployment loadouts are MLA only too. See [Races and Add-ons](Races-and-Add-ons).
+A war fought as Legion, Bugs, Exiles, or another race from a server mod deals cards by matching each card to that race's units of the same kind and tier. A few cards and loadouts are MLA only. [Races and Add-ons](Races-and-Add-ons) lists them.
 
 ## The treasure planet
 
-Every war holds exactly one treasure planet, and the way the galaxy is built always places it near the centre. Its panel reads: "This is a treasure planet, hiding a loadout you have yet to unlock. But beware the guardians! Armed with whatever technology bonuses you bring with you to this planet; they will stop at nothing to defend its secrets." Winning there unlocks a loadout for every future war. [Loadouts](Loadouts) explains the offer and The Guardians who defend it.
+Every war holds one treasure planet near the centre of the galaxy. Winning there unlocks a loadout for every future war. [Loadouts](Loadouts) explains the offer and The Guardians who defend it.

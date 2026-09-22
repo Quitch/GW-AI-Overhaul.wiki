@@ -32,15 +32,15 @@ The Techs dropdown picks the deck of tech cards the war deals from: Basic or Gal
 
 ## Galaxy size
 
-Small, Medium, Large, Epic, or Uber, from 18 to 78 systems. The tooltip warns: "Bigger galaxies will result in more commanders, larger maps, higher CPU and RAM requirements, and will likely pose a greater challenge to complete." The Bigger Galactic War mod adds four larger sizes. See [Game Options](Game-Options).
+Small, Medium, Large, Epic, or Uber, from 18 to 78 systems. Bigger galaxies are longer, harder, and need a faster PC. The Bigger Galactic War mod adds four larger sizes. See [Game Options](Game-Options#galaxy-size).
 
 ## Seed Value
 
-The same seed rebuilds the same galaxy and the same enemies, provided the faction, difficulty, game options, and installed mods match. Planet names still vary. Leave it alone for a fresh galaxy. A war's seed is shown on the galaxy map in the Galactic War Overhaul panel (see [Planetary Intelligence](Planetary-Intelligence)).
+Leave it alone for a fresh galaxy, or enter a seed to rebuild a galaxy you have played before. See [Game Options](Game-Options#seeds).
 
 ## War name
 
-Name the war, then start it.
+Name the war, then start it. [Playing a War](Playing-a-War) explains what happens next.
 
 ## Mods that change this screen
 

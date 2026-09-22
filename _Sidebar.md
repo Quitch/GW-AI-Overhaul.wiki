@@ -4,6 +4,8 @@
 
 - [Home](Home)
 - [Setting Up a War](Setting-Up-a-War)
+- [Playing a War](Playing-a-War)
+- [Glossary](Glossary)
 
 **Setting up a war**
 
@@ -35,7 +37,3 @@
 **Help**
 
 - [FAQ](FAQ)
-
-**Modding**
-
-- [Modding API](Modding-API)
