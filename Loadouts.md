@@ -71,4 +71,4 @@ Winning the battle unlocks the loadout immediately, for this and every future wa
 
 ## Retired loadouts
 
-From the next release, the CEO, Assault, and Storage Commander loadouts are no longer offered, and the counts on this wiki leave them out. Version 7.3.2 still offers them. A war already started with one of them continues.
+Version 7.4.0 retired the CEO, Assault, and Storage Commander loadouts. They are no longer offered, and the counts on this wiki leave them out. A war already started with one of them continues.
