@@ -2,7 +2,7 @@
 
 ![Galactic War Overhaul](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon.png)
 
-Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.4.0 for players: what every setting, card, and faction does, in the game's own names and numbers.
+Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.4.1 for players: what every setting, card, and faction does, in the game's own names and numbers.
 
 ## What the mod changes
 
@@ -21,7 +21,7 @@ Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TIT
 
 ## Installation
 
-Install the mod through the in-game [Community Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1417396826). It needs Planetary Annihilation: TITANS.
+Install the mod through the in-game [Community Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1417396826). It needs Planetary Annihilation: TITANS, and Community Mods installs its one dependency, [Mod Translations](https://github.com/Quitch/Mod-Translations), alongside it.
 
 ## Pages
 
@@ -45,7 +45,6 @@ Any faction can field any race, except that a Cluster player is always MLA. The 
 
 Install these through Community Mods like GWO itself.
 
-- **Mod Translations**, which shows GWO's text in your language (see Translations below)
 - **Shared Systems for Galactic War**, which replaces generated systems with real maps
 - **[AI Chat](https://github.com/Quitch/ai-chat)**, whose AI allies report to you in team chat (type "report" for a status report)
 - **[Show AI Personality Names](https://github.com/Quitch/AI-Personality-Names)**, which shows each AI's personality in place of its name on the player list
@@ -75,7 +74,7 @@ The Galactic War Overhaul panel on the galaxy map lists any incompatible mod it 
 
 ## Translations
 
-GWO's text is translated into German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Russian, Simplified Chinese, and Traditional Chinese. Seeing them needs the [Mod Translations](https://github.com/Quitch/Mod-Translations) mod enabled alongside GWO. To fix a translation, join the [Galactic War Overhaul project on Playglot](https://playglot.pro/projects/galactic-war-overhaul).
+GWO's text is translated into German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Russian, Simplified Chinese, and Traditional Chinese. They are shown by the Mod Translations mod, which GWO requires; without it, GWO's text is English. To fix a translation, join the [Galactic War Overhaul project on Playglot](https://playglot.pro/projects/galactic-war-overhaul).
 
 ## Discussion and bugs
 
