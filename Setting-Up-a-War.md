@@ -20,7 +20,7 @@ The Difficulty dropdown offers nine named tiers from Beginner to Uber, plus Cust
 
 ## AI
 
-The AI button opens a table with one row per installed race and two columns, Opponent and Ally, so you choose the brain your enemies use and the brain your Sub Commanders and allies use, per race. See [AI Brains](AI-Brains).
+The AI button opens a table with one row per installed race and two columns, Opponent and Ally, so you choose the brain your enemies use and the brain your Sub Commanders and allies use, per race. From the next release, a third column, Co-op, chooses the brain of the AI players a host adds in co-op. See [AI Brains](AI-Brains).
 
 ## Game Options
 

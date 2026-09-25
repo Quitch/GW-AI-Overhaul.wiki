@@ -17,6 +17,18 @@ By default every player shares one inventory. Two settings in the Co-op Campaign
 
 Players with separate tech may hold copies of each other's cards. The Sub Commander card's weight uses the larger of the host's retinue and every player's retinue combined.
 
+## AI players
+
+From the next release, the host can fill an empty slot with an AI player: press Add AI on the empty slot in the player list. The AI takes a name from the base game's list of AI names, one of the host's commanders (one of its race's in a race war), and the next colour in the players' sequence. Its row is marked "AI Commander".
+
+- **In battle** it fights beside the players as an allied army, at the war's difficulty tier and with the same economy as the players. The Co-op column of the AI window picks its brain. See [AI Brains](AI-Brains).
+- **Tech.** With shared tech, AI players field the host's tech. With Separate loadout & tech, each AI player has its own: it picks the best loadout it can from the host's unlocked loadouts, receives its own offer every time the host explores, and rerolls, takes, or swaps cards by what they would do for it. It also holds its own star cards and Sub Commanders. Any player can view an AI player's loadout and cards with the Inventory button on its row. With Separate races, it picks a race from the war's offer, preferring one no player fields.
+- **Slots.** An AI player takes a slot, so a war made for four players can be fought by two people and two AI players. A player who returns while an AI player holds their slot is refused until the host kicks an AI player or adds a slot. After a battle, Add AI waits up to a minute for the players who fought it to come back.
+- **Kick.** Press Kick, then "Kick this AI?", to remove an AI player. It is gone for good, with its cards, and its slot opens again.
+- **Playing alone.** AI players take part only in a co-op session. When the host plays the war without one, they sit out battles and offers. When a session opens again, their slots come back, and each catches up on the offers it missed.
+
+The war panel lists AI players after the players.
+
 ## On the galaxy map
 
 - **Ping:** select an unexplored system and press Ping to mark it for everyone. Pings have a three-second cooldown and change nothing in the war.
@@ -30,11 +42,13 @@ The war is scaled for the number of players it was created with:
 - boss Commanders, the minimum armies per system, and the reinforcement rate are multiplied by the player count
 - system size grows one step for every extra player
 
-If more players join than the war was scaled for, victory badges are disabled for that war.
+If more players join than the war was scaled for, victory badges are disabled for that war. From the next release, AI players count as players for this.
 
 ## The treasure planet
 
 Each player is judged on their own unlocks. With shared tech the host's offer is the war's; with separate tech each player receives their own. The Guardians hold every player's tech combined. See [Loadouts](Loadouts).
+
+From the next release, an AI player counts as owning every loadout, so it receives an ordinary offer at the treasure planet, and the Guardians hold its tech too.
 
 ## Leaving and rejoining
 
