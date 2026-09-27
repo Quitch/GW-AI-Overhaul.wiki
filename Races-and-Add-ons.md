@@ -8,7 +8,7 @@ Races need the **GW Server Mods** mod plus the race's own server mod. Without GW
 
 ## Choosing your race
 
-The Race picker on the war setup screen (tooltip "The units you and your Sub Commanders field. Each race's AI is picked with the AI button.") sets the units you and your Sub Commanders use. Your tech cards apply to your race's units by matching each card to the units of the same kind and tier. Choosing Cluster as your faction locks the race to MLA.
+The Race picker on the war setup screen (tooltip "The units you and your Sub Commanders field. Each race's AI is picked with the AI button.") sets the units you and your Sub Commanders use. Your tech cards apply to your race's units by matching each card to the units of the same kind and tier. From the next release, combat units must also share a job, such as anti-air, artillery, or scout: a card for the Stinger, an anti-air bot, changes Legion's anti-air Patriot and none of its other bots. Choosing Cluster as your faction locks the race to MLA.
 
 ## Enemy races
 
@@ -32,7 +32,7 @@ MLA only: Protocol: Kill-switch, Planetary Radar Tech, every [Upgrade Tech](Upgr
 | Section 17  | MLA units, and for Legion the Ligma, Ægir, and gantry with its four exclusives: Big Bill, Pineapple, Floater, and Horntail |
 | Osmech      | 45 MLA units, many of them titans. Osmech ships no AI data, so only players field them                                     |
 
-An add-on's units arrive with the vanilla unit of the same kind: unlock the vanilla unit and the add-on's equivalents come with it. A Legion or Bugs player's card tooltips name the add-on units that race receives.
+An add-on's units arrive with the vanilla unit of the same kind (from the next release, the same kind and job for combat units): unlock the vanilla unit and the add-on's equivalents come with it. A Legion or Bugs player's card tooltips name the add-on units that race receives.
 
 ## Missing mods
 

@@ -77,7 +77,7 @@ Every card the war could deal you goes into one pot with a **weight**. A card wi
 
 ## Races
 
-A war fought as Legion, Bugs, Exiles, or another race from a server mod deals cards by matching each card to that race's units of the same kind and tier. A few cards and loadouts are MLA only. [Races and Add-ons](Races-and-Add-ons) lists them.
+A war fought as Legion, Bugs, Exiles, or another race from a server mod deals cards by matching each card to that race's units of the same kind and tier, and from the next release, for combat units, the same job. A few cards and loadouts are MLA only. [Races and Add-ons](Races-and-Add-ons) lists them.
 
 ## The treasure planet
 
