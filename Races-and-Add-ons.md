@@ -8,7 +8,7 @@ Races need the **GW Server Mods** mod plus the race's own server mod. Without GW
 
 ## Choosing your race
 
-The Race picker on the war setup screen (tooltip "The units you and your Sub Commanders field. Each race's AI is picked with the AI button.") sets the units you and your Sub Commanders use. Your tech cards apply to your race's units by matching each card to the units of the same kind and tier. From the next release, combat units are also matched by job, such as anti-air, artillery, or scout: a card for the Stinger, an anti-air bot, changes Legion's anti-air Patriot and none of its other bots. A race unit whose job no vanilla unit of its kind has is matched to some of that kind's other vanilla units. Choosing Cluster as your faction locks the race to MLA.
+The Race picker on the war setup screen (tooltip "The units you and your Sub Commanders field. Each race's AI is picked with the AI button.") sets the units you and your Sub Commanders use. Your tech cards apply to your race's units by matching each card to the units of the same kind and tier. From the next release, combat units, defences, and superweapons are also matched by job, such as anti-air, artillery, or scout: a card for the Stinger, an anti-air bot, changes Legion's anti-air Patriot and none of its other bots, and a card for the Laser Defense Tower changes the race's turrets but not its walls, mines, or artillery. Basic artillery comes from Artillery Tech and advanced defences from Advanced Defense Technology, as for MLA. A race unit whose job no vanilla unit of its kind has is matched to some of that kind's other vanilla units. Choosing Cluster as your faction locks the race to MLA.
 
 ## Enemy races
 
