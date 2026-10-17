@@ -8,7 +8,7 @@ Races need the **GW Server Mods** mod plus the race's own server mod. Without GW
 
 ## Choosing your race
 
-The Race picker on the war setup screen (tooltip "The units you and your Sub Commanders field. Each race's AI is picked with the AI button.") sets the units you and your Sub Commanders use. Your tech cards apply to your race's units by matching each card to the units of the same kind and tier. From the next release, combat units, defences, and superweapons are also matched by job, such as anti-air, artillery, or scout: a card for the Stinger, an anti-air bot, changes Legion's anti-air Patriot and none of its other bots, and a card for the Laser Defense Tower changes the race's turrets but not its walls, mines, or artillery. Basic artillery comes from Artillery Tech and advanced defences from Advanced Defense Technology, as for MLA. A race unit whose job no vanilla unit of its kind has is matched to some of that kind's other vanilla units. Choosing Cluster as your faction locks the race to MLA.
+The Race picker on the war setup screen (tooltip "The units you and your Sub Commanders field. Each race's AI is picked with the AI button.") sets the units you and your Sub Commanders use. Your tech cards apply to your race's units by matching each card to the units of the same kind and tier. Combat units, defences, and superweapons are also matched by job, such as anti-air, artillery, or scout: a card for the Stinger, an anti-air bot, changes Legion's anti-air Patriot and none of its other bots, and a card for the Laser Defense Tower changes the race's turrets but not its walls, mines, or artillery. Basic artillery comes from Artillery Tech and advanced defences from Advanced Defense Technology, as for MLA. A race unit whose job no vanilla unit of its kind has is matched to some of that kind's other vanilla units. Choosing Cluster as your faction locks the race to MLA.
 
 ## Enemy races
 
@@ -16,13 +16,13 @@ The enemy pool is every installed race plus MLA. Disable a race mod to keep it o
 
 ## Races
 
-| Race   | Commanders                                         | Brains          | Notes                                                                                                                                                                                                                                                                                          |
-| ------ | -------------------------------------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Legion | Overwatch, Cyclops, Cataphract, Raptor, Quad, Tank | Titans, Queller | Every card in the Basic deck applies to Legion units. The Galactic War Overhaul deck's Upgrade Tech cards do not exist for Legion                                                                                                                                                              |
-| Bugs   | Bug Alpha Commander                                | Titans          | Research factories and their unlocks work as in a skirmish. Nothing is withheld beyond the MLA-only cards and loadouts. Known issue: some cards for MLA units Bugs can access are not dealt                                                                                                    |
-| Exiles | Maxim, Blueberry, Brainiac                         | Titans          | Exiles field no orbital unit beyond the launcher, so every orbital card is withheld, plus the MLA-only cards and loadouts. Known issue: some cards for MLA units Exiles can access are not dealt. From the next release, Taurus is not offered: the current Exiles release does not include it |
+| Race   | Commanders                                         | Brains          | Notes                                                                                                                                                                                                                                                                   |
+| ------ | -------------------------------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Legion | Overwatch, Cyclops, Cataphract, Raptor, Quad, Tank | Titans, Queller | Every card in the Basic deck applies to Legion units. The Galactic War Overhaul deck's Upgrade Tech cards do not exist for Legion                                                                                                                                       |
+| Bugs   | Bug Alpha Commander                                | Titans          | Research factories and their unlocks work as in a skirmish. Nothing is withheld beyond the MLA-only cards and loadouts. Known issue: some cards for MLA units Bugs can access are not dealt                                                                             |
+| Exiles | Maxim, Blueberry, Brainiac                         | Titans          | Exiles field no orbital unit beyond the launcher, so every orbital card is withheld, plus the MLA-only cards and loadouts. Known issue: some cards for MLA units Exiles can access are not dealt. Taurus is not offered: the current Exiles release does not include it |
 
-MLA only: Protocol: Kill-switch, Planetary Radar Tech, every [Upgrade Tech](Upgrade-Tech) card except Commander Upgrade Tech and the three Sub Commander techs, and the Paratrooper, Nomad, and Rapid Deployment loadouts. From the next release, the Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech loadouts are MLA only too.
+MLA only: Protocol: Kill-switch, Planetary Radar Tech, every [Upgrade Tech](Upgrade-Tech) card except Commander Upgrade Tech and the three Sub Commander techs, and the Paratrooper, Nomad, and Rapid Deployment loadouts. The Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech loadouts are MLA only too.
 
 ## Add-ons
 
@@ -32,7 +32,7 @@ MLA only: Protocol: Kill-switch, Planetary Radar Tech, every [Upgrade Tech](Upgr
 | Section 17  | MLA units, and for Legion the Ligma, Ægir, and gantry with its four exclusives: Big Bill, Pineapple, Floater, and Horntail |
 | Osmech      | 45 MLA units, many of them titans. Osmech ships no AI data, so only players field them                                     |
 
-An add-on's units arrive with the vanilla unit of the same kind (from the next release, combat units are also matched by job): unlock the vanilla unit and the add-on's equivalents come with it. A Legion or Bugs player's card tooltips name the add-on units that race receives.
+An add-on's units arrive with the vanilla unit of the same kind (combat units are also matched by job): unlock the vanilla unit and the add-on's equivalents come with it. A Legion or Bugs player's card tooltips name the add-on units that race receives.
 
 ## Missing mods
 

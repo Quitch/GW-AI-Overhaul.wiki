@@ -33,7 +33,7 @@ A second panel on the galaxy map records how the war was created:
 - Mod and War, the mod version now and the version the war began on
 - Seed
 - Difficulty and Size
-- Opponent AI and Ally AI, per race when they differ
+- Opponent AI and Ally AI, per race when they differ, and in co-op, Co-op AI, naming the brain of every race the host's AI players field
 - Deck
 - Options
 - Co-Op Settings

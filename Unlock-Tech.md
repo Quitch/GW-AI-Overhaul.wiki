@@ -2,6 +2,8 @@
 
 Unlock Tech adds units, structures, or whole trees to your inventory. Weights and the terms near, far, flooded, dry, and T2 access are defined on [Tech Cards](Tech-Cards). Unless a row says otherwise a card is offered to every race.
 
+A card dealt while you lack some of its units counts only units you could still gain. Units your loadout gives up for good, as Tactical Nuke, Space Excavation, and Tourist do, are not counted, so a card that would unlock nothing is not offered.
+
 ## Basic trees
 
 | Name                        | Description                                                                                                                                                       | Effect                                             | Requires | Weight                                                                                                            |

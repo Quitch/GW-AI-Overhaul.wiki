@@ -3,7 +3,7 @@
 The terms this wiki uses, in alphabetical order.
 
 - **Add-on:** a unit mod that adds units to a race rather than being a race of its own: Second Wave, Section 17, or Osmech. See [Races and Add-ons](Races-and-Add-ons#add-ons).
-- **AI player:** from the next release, an AI that the host of a co-op war puts into an empty slot, and that plays beside the players. See [Co-op](Co-op#ai-players).
+- **AI player:** an AI that the host of a co-op war puts into an empty slot, and that plays beside the players. See [Co-op](Co-op#ai-players).
 - **Allied Commander:** an AI Commander from your faction who joins you in one system and fights on your side. It is marked ALLY in [Planetary Intelligence](Planetary-Intelligence). See [Game Modes](Game-Modes#allied-commanders).
 - **Army:** one player in a battle. An army usually has one Commander, but a shared army has several.
 - **Available Tech:** the card already dealt to a system you can move to. It is shown in Planetary Intelligence and joins the offer when you explore that system. See [Tech Cards](Tech-Cards#offers).

@@ -50,7 +50,7 @@ Yes. A war remembers the race mods and add-ons it was created with. A missing ra
 
 ## Why is a loadout dimmed in the Commander picker?
 
-Paratrooper, Nomad, and Rapid Deployment depend on MLA units and cannot be used by another race. From the next release, neither can Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, or Defense Tech, whose changes reach only MLA units. See [Loadouts](Loadouts).
+Paratrooper, Nomad, and Rapid Deployment depend on MLA units and cannot be used by another race. Neither can Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, or Defense Tech, whose changes reach only MLA units. See [Loadouts](Loadouts).
 
 ## Why did I not earn a badge?
 
@@ -65,4 +65,4 @@ Badges are not earned on Custom difficulty, with developer mode on, or in a co-o
 
 ## Reporting a bug
 
-Open a [new issue](https://github.com/Quitch/GW-AI-Overhaul/issues) on GitHub. Include the mod version and seed from the Galactic War Overhaul panel.
+Press **Report a Galactic War Bug** on the war setup screen, in the galaxy map's menu, or in the menu of a Galactic War battle. It opens a new bug report on GitHub in your web browser, filled in with your war's details, tech cards, co-op settings, mods, and game language. You can also open a [new issue](https://github.com/Quitch/GW-AI-Overhaul/issues) yourself: include the mod version and seed from the Galactic War Overhaul panel.

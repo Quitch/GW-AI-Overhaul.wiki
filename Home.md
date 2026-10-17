@@ -2,7 +2,7 @@
 
 ![Galactic War Overhaul](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon.png)
 
-Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.4.1 for players: what every setting, card, and faction does, in the game's own names and numbers.
+Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.7.0 for players: what every setting, card, and faction does, in the game's own names and numbers.
 
 ## What the mod changes
 
@@ -78,4 +78,4 @@ GWO's text is translated into German, Spanish, French, Italian, Japanese, Korean
 
 ## Discussion and bugs
 
-Join the [Planetary Annihilation official Discord](https://discord.gg/pa). To report a bug, open a [new issue](https://github.com/Quitch/GW-AI-Overhaul/issues) with the mod version and seed from the Galactic War Overhaul panel. See the [FAQ](FAQ) for known issues.
+Join the [Planetary Annihilation official Discord](https://discord.gg/pa). To report a bug, press Report a Galactic War Bug on the war setup screen or in the galaxy map's menu, or open a [new issue](https://github.com/Quitch/GW-AI-Overhaul/issues) with the mod version and seed from the Galactic War Overhaul panel. See the [FAQ](FAQ) for known issues.

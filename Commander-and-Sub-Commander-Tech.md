@@ -4,7 +4,7 @@ These cards change your Commander, bring Sub Commanders into your battles, or im
 
 ## Commander cards
 
-A commander card's weight grows with the number of Sub Commanders you field, because every card applies to them too: the base grows by a third of itself per Sub Commander, capped at double. Cluster players always get the base.
+A commander card's weight grows with the number of Sub Commanders you field, because every card applies to them too: the base grows by a third of itself per Sub Commander, capped at double. Cluster players always get the base. Commander cards also strengthen a stock commander that a race army keeps, such as the Guardians' Unicorn in a Legion war.
 
 | Name                         | Description                                                                                                                    | Effect                                                                                                      | Requires | Weight                                                                                     |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------ |

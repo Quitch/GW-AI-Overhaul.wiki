@@ -1,6 +1,6 @@
 # AI Brains
 
-The AI button on the war setup screen chooses which AI runs your enemies and which runs your allies, per race. Its text reads: "TITANS: base game AI / QUELLER: greater challenge at the cost of performance / PENCHANT: increased personality / An AI that does not know a race is not offered for it." The table has one row per installed race and two columns, Opponent and Ally. From the next release it has a third column, Co-op, and the text adds "CO-OP: the AI players a host adds to a co-op session".
+The AI button on the war setup screen chooses which AI runs your enemies and which runs your allies, per race. Its text reads: "TITANS: base game AI / QUELLER: greater challenge at the cost of performance / PENCHANT: increased personality / CO-OP: the AI players a host adds to a co-op session / An AI that does not know a race is not offered for it." The table has one row per installed race and three columns, Opponent, Ally, and Co-op.
 
 | Brain    | Races it knows | Character                                                                                                              |
 | -------- | -------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -10,7 +10,7 @@ The AI button on the war setup screen chooses which AI runs your enemies and whi
 
 **Opponent** is the brain your enemy factions use. **Ally** is the brain your Sub Commanders and any allied Commander use. You can pick different brains for each, and different brains for each race.
 
-**Co-op**, from the next release, is the brain the host's [AI players](Co-op#ai-players) use. Until you pick one, it follows the Opponent brain.
+**Co-op** is the brain the host's [AI players](Co-op#ai-players) use. Until you pick one, it follows the Opponent brain.
 
 ## Queller
 
