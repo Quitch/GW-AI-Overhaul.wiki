@@ -55,7 +55,7 @@ If your own loadout is offered again mid-war, taking it adds one data bank. Gene
 
 ## MLA only
 
-Paratrooper, Nomad, and Rapid Deployment depend on MLA units. Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech are MLA only too: their changes reach only MLA units. A race player who already holds one of them in a war keeps it. MLA-only loadouts are dimmed for other races on the setup screen and are left out of the treasure pool for race players.
+Paratrooper, Nomad, and Rapid Deployment depend on MLA units. Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech are MLA only too: their changes reach only MLA units. A race player who already holds one of them in a war keeps it. MLA-only loadouts carry only the MLA race icon, are dimmed for other races on the setup screen, and are left out of the treasure pool for race players.
 
 ## The treasure planet and The Guardians
 

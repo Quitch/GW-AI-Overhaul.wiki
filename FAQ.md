@@ -50,7 +50,7 @@ Yes. A war remembers the race mods and add-ons it was created with. A missing ra
 
 ## Why is a loadout dimmed in the Commander picker?
 
-Paratrooper, Nomad, and Rapid Deployment depend on MLA units and cannot be used by another race. Neither can Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, or Defense Tech, whose changes reach only MLA units. See [Loadouts](Loadouts).
+Paratrooper, Nomad, and Rapid Deployment depend on MLA units and cannot be used by another race. Neither can Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, or Defense Tech, whose changes reach only MLA units. The race icons on each loadout show which races can use it. See [Loadouts](Loadouts).
 
 ## Why did I not earn a badge?
 

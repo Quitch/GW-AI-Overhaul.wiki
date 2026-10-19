@@ -8,7 +8,7 @@ Pick one of five factions: Legonis Machina, Foundation, Synchronous, Revenants, 
 
 ## Commander
 
-The Commander button opens a picker with every loadout. Loadouts you have not yet unlocked are shown locked, and loadouts your race cannot use are dimmed. Each loadout carries a favourite toggle drawn as a commander face; it lights up when pinned (tooltip "Toggle Favourite") and favourites sort to the front. The picker restores the loadout you used last. See [Loadouts](Loadouts).
+The Commander button opens a picker with every loadout. Loadouts you have not yet unlocked are shown locked, and loadouts your race cannot use are dimmed. Each unlocked loadout shows an icon in its bottom-right corner for every race you can pick that can use it, drawn in that race's colour; hover over an icon for the race's name. With no race mods, or under Cluster, that is MLA alone. Each loadout carries a favourite toggle drawn as a commander face; it lights up when pinned (tooltip "Toggle Favourite") and favourites sort to the front. The picker restores the loadout you used last. See [Loadouts](Loadouts).
 
 ## Race
 
