@@ -19,7 +19,7 @@ The Techs dropdown on the war setup screen picks which cards a war can deal. Its
 - **Basic** is the base game's 56 cards, with their errors fixed.
 - **Galactic War Overhaul** is Basic plus everything this mod adds, plus three base-game cards the base game never dealt: Intelligence Fabrication Tech, Improved Intelligence Tech, and Improved Energy Weapons.
 
-Galactic War Overhaul is the default and the last deck you used is remembered. Other mods can add cards, loadouts, and decks of their own. To make one, start from the [New Galactic War Cards](https://github.com/Quitch/New-GW-Cards) template.
+Galactic War Overhaul is the default and the last deck you used is remembered. Other mods can add cards, loadouts, and decks of their own. To make one, start from the [New Galactic War Cards](https://github.com/Quitch/New-GW-Cards) template. Questions about making your own loadouts or tech cards go to its [Discussions](https://github.com/Quitch/New-GW-Cards/discussions), not to GWO's issues.
 
 ## Offers
 

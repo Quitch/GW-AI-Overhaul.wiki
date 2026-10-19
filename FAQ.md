@@ -56,6 +56,10 @@ Paratrooper, Nomad, and Rapid Deployment depend on MLA units and cannot be used 
 
 Badges are not earned on Custom difficulty, with developer mode on, or in a co-op war with more players than it was scaled for. See [Difficulty](Difficulty).
 
+## How do I make my own loadout or tech card?
+
+Start from the [New Galactic War Cards](https://github.com/Quitch/New-GW-Cards) template. Ask questions about making loadouts or tech cards in its [Discussions](https://github.com/Quitch/New-GW-Cards/discussions), and report a problem with the template in its [issues](https://github.com/Quitch/New-GW-Cards/issues). A problem with a card mod someone else made goes to that mod's author.
+
 ## Known issues
 
 - The player and planet lists show MLA commander icons whatever the race. This is a base-game bug.
