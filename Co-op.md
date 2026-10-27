@@ -52,6 +52,8 @@ Each player is judged on their own unlocks. With shared tech the host's offer is
 
 An AI player counts as owning every loadout, so it receives an ordinary offer at the treasure planet, and the Guardians hold its tech too.
 
+With Separate loadout & tech, once The Guardians are the last boss in the galaxy, their battle is the only one left, so each AI player deletes the weak tech cards that would help The Guardians, as a player could with Delete Tech. It keeps a card that a human player's tech already gives The Guardians, any loadout, and any card it would need for its only basic land factory or extractor, and it judges its cards again after each new offer.
+
 ## Leaving and rejoining
 
 A viewer who leaves keeps a copy of the war and can carry on with it alone. A viewer who rejoins picks up the war as it stands, and their Sub Commanders are kept for them. After a battle only the host can press Continue War; viewers wait for the host.
