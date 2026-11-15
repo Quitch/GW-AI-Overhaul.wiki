@@ -25,6 +25,10 @@ Your faction decides:
 
 It does not change your units, your tech, or which loadouts you can pick. Choosing Cluster locks your race to MLA.
 
+## Colours
+
+Each faction has its own range of army colours around the faction colour in the [Playstyle](#playstyle) table. An enemy faction's commanders take colours from that faction's range, and its main commander usually takes the faction colour. Your Sub Commanders and any allied Commander take colours from your faction's range, never a player's colour. Every colour in these ranges is light enough to show the black symbol on a strategic icon, and none looks like a colour that another army in the same battle can have.
+
 ## Bosses
 
 Every enemy faction has a boss on its home system, always fielding the Pumpkin Commander. A boss's economy and AI tech are those of the farthest system in the galaxy, and it fields several Commanders in one shared army: the [difficulty](Difficulty) tier's boss commander count, multiplied by the number of co-op players. The war ends when the last boss falls.

@@ -35,7 +35,7 @@ The war panel lists AI players after the players.
 
 - **Ping:** select an unexplored system and press Ping to mark it for everyone. Pings have a three-second cooldown and change nothing in the war. AI players ping too (see [AI players](#ai-players)).
 - **Selection:** your selection follows the host's until you pick a system of your own.
-- **Colours:** every player takes a colour from the faction's co-op palette. Sub Commanders never share a player's colour.
+- **Colours:** every player takes a colour from the faction's co-op palette. Sub Commanders never share a player's colour (see [Factions](Factions#colours)).
 
 ## Scaling
 
