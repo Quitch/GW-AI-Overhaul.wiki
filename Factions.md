@@ -27,7 +27,7 @@ It does not change your units, your tech, or which loadouts you can pick. Choosi
 
 ## Colours
 
-Each faction has its own range of army colours around the faction colour in the [Playstyle](#playstyle) table. An enemy faction's commanders take colours from that faction's range, and its main commander usually takes the faction colour. Your Sub Commanders and any allied Commander take colours from your faction's range, never a player's colour. Every colour in these ranges is light enough to show the black symbol on a strategic icon, and none looks like a colour that another army in the same battle can have.
+Each faction has its own range of army colours around the faction colour in the [Playstyle](#playstyle) table. An enemy faction's commanders take colours from that faction's range, and its main commander usually takes the faction colour. Your Sub Commanders and any allied Commander take colours from your faction's range, never a player's colour. Every colour in these ranges is light enough to show the black symbol on a strategic icon, and none looks like a colour that another army in the same battle can have. When a battle has more of a faction's commanders than its range holds, the extra ones share one colour.
 
 ## Bosses
 
