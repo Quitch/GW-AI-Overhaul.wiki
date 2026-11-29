@@ -12,7 +12,7 @@ The Race picker on the war setup screen (tooltip "The units you and your Sub Com
 
 ## Enemy races
 
-The enemy pool is every installed race plus MLA. Disable a race mod to keep it out of a war. The Unique Races [game option](Game-Options) stops enemy factions sharing a race with you or with each other until every race in play has been used. Each race is fought by the [AI brain](AI-Brains) that knows it.
+The enemy pool is every installed race plus MLA. Disable a race mod to keep it out of a war. From the next release, you can instead press the AI button on the war setup screen and switch the race OFF in the Opponent column. MLA can be switched off like any race, but one race always stays on. The Guardians field your race whatever the switches say. An enemy Cluster faction that draws a race other than MLA fights as an ordinary faction, without Cluster's Commander stacks. If the only races left on belong to mods you have since disabled, Go To War asks you to switch a race on. The war panel lists the races a restricted war allows. The Unique Races [game option](Game-Options) stops enemy factions sharing a race with you or with each other until every race in play has been used. Each race is fought by the [AI brain](AI-Brains) that knows it.
 
 ## Races
 

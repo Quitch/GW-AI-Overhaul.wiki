@@ -20,7 +20,7 @@ The Difficulty dropdown offers nine named tiers from Beginner to Uber, plus Cust
 
 ## AI
 
-The AI button opens a table with one row per installed race and three columns, Opponent, Ally, and Co-op, so you choose the brain your enemies use, the brain your Sub Commanders and allies use, and the brain of the AI players a host adds in co-op, per race. See [AI Brains](AI-Brains).
+The AI button opens a table with one row per installed race and three columns, Opponent, Ally, and Co-op, so you choose the brain your enemies use, the brain your Sub Commanders and allies use, and the brain of the AI players a host adds in co-op, per race. From the next release, an ON/OFF switch beside each Opponent and Co-op dropdown chooses whether that side may field the race at all: OFF in the Opponent column keeps a race out of the enemy factions, and OFF in the Co-op column keeps it from AI players under Separate races. A race switched OFF has its dropdown greyed out, and the last race ON in a column cannot be switched off. See [AI Brains](AI-Brains) and [Races and Add-ons](Races-and-Add-ons).
 
 ## Game Options
 
