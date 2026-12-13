@@ -2,11 +2,11 @@
 
 The AI button on the war setup screen chooses which AI runs your enemies and which runs your allies, per race. Its text reads: "TITANS: base game AI / QUELLER: greater challenge at the cost of performance / PENCHANT: increased personality / CO-OP: the AI players a host adds to a co-op session / An AI that does not know a race is not offered for it. / A race switched off is not fielded by that side. The co-op switches need separate races enabled." The table has one row per installed race, starting with the race's icon, and three columns, Opponent, Co-op, and Ally. Each Opponent and Co-op cell has an ON/OFF switch that decides whether that side may field the race (see [Enemy races](Races-and-Add-ons#enemy-races)). The Co-op switches are locked until Separate races is on.
 
-| Brain    | Races it knows | Character                                                                                                              |
-| -------- | -------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Titans   | Every race     | The base game's AI, following the faction's unit mix and the commander's personality                                   |
-| Queller  | MLA and Legion | A harder AI that costs more processing. It fights with the faction's preferred arm and has its own behaviour in an FFA |
-| Penchant | MLA only       | The base game's AI given a distinct flavour on top of its personality                                                  |
+| Brain    | Races it knows                                                                                                  | Character                                                                                                              |
+| -------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Titans   | Every race                                                                                                      | The base game's AI, following the faction's unit mix and the commander's personality                                   |
+| Queller  | MLA and Legion. From the next release, Bugs and Exiles too, while the Queller AI mod 5.28.0 or later is enabled | A harder AI that costs more processing. It fights with the faction's preferred arm and has its own behaviour in an FFA |
+| Penchant | MLA only                                                                                                        | The base game's AI given a distinct flavour on top of its personality                                                  |
 
 **Opponent** is the brain your enemy factions use. **Ally** is the brain your Sub Commanders and any allied Commander use. You can pick different brains for each, and different brains for each race.
 
