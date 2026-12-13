@@ -41,7 +41,7 @@ The size tooltip warns: "Bigger galaxies will result in more commanders, larger 
 
 ## Seeds
 
-The Seed Value field's tooltip reads: "The same seed rebuilds the same galaxy and the same enemies, provided the galaxy size, number of players, faction, difficulty, and game options match and the same mods are installed. Planet names still vary. Leave it alone for a fresh galaxy." The tooltip also lists the settings behind the AI button, so the AIs and race switches chosen there must match too. A war's seed is shown in its Galactic War Overhaul panel on the galaxy map, so a galaxy worth replaying can be noted down.
+The Seed Value field's tooltip reads: "The same seed rebuilds the same galaxy and the same enemies, provided the galaxy size, number of players, faction, difficulty, game options, and the settings behind the AI button match and the same mods are installed. Planet names still vary. Leave it alone for a fresh galaxy." So the AIs and race switches chosen with the AI button must match too. A war's seed is shown in its Galactic War Overhaul panel on the galaxy map, so a galaxy worth replaying can be noted down.
 
 ## Systems
 

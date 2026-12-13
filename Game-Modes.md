@@ -1,6 +1,6 @@
 # Game Modes
 
-Every enemy system that is not a boss system rolls each game mode separately, at the rate set by the [difficulty](Difficulty) tier. The active modes appear under Game Modifiers in [Planetary Intelligence](Planetary-Intelligence) and on a bar in the live game, for example "Sudden Death | Bounties x0.3".
+Every enemy system that is not a boss system rolls each game mode separately, at the rate set by the [difficulty](Difficulty) tier. The active modes appear under Game Modifiers in [Planetary Intelligence](Planetary-Intelligence). Sudden Death, Eradicate, and Bounties also appear on a bar in the live game, for example "Sudden Death | Bounties x0.3".
 
 ## The four modes
 
@@ -17,7 +17,7 @@ Four cards force a mode on in every system for the rest of the war: Bounty Tech,
 
 ## FFA systems
 
-In every non-boss system, each other enemy faction has a 25% roll to contest it. A contesting faction fields a shared army of Commanders, half as many (rounded up) as the primary faction's Commanders plus one, holding the same [AI tech](AI-Tech) as the primary faction. It fights you and the primary faction alike. A system taken by a contesting faction falls when that faction's boss is defeated. Under the Cluster faction every contesting force is a Security stack (see [Factions](Factions)).
+In every non-boss system, each other enemy faction has a 25% roll to contest it. A contesting faction fields a shared army of Commanders, half as many as the primary faction's, rounded up, holding the same [AI tech](AI-Tech) as the primary faction. It fights you and the primary faction alike. A system taken by a contesting faction falls when that faction's boss is defeated. Under the Cluster faction every contesting force is a Security stack (see [Factions](Factions)).
 
 ## Allied Commanders
 

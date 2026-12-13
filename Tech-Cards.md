@@ -51,7 +51,7 @@ Every card the war could deal you goes into one pot with a **weight**. A card wi
 
 - **Weight:** how often a card is offered relative to the other cards in the pot. Higher is more often.
 - **Near, moderate, and far:** how many jumps the system is from your starting system, measured against the thresholds below for your galaxy size.
-  - A card with two weights, such as "60 near, 30 far", uses one threshold. The system is far when its distance is greater than that threshold, and near otherwise. Most such cards use the Near column.
+  - A card with two weights, such as "60 far, 30 near", uses one threshold. The system is far when its distance is greater than that threshold, and near otherwise. Most such cards use the Near column.
   - A card with three weights, such as "100 far, 50 moderate, 25 near", is far when its distance is greater than the Far column, moderate when it is greater than the Moderate column, and near otherwise.
 
   | Galaxy     | Near | Moderate | Far |

@@ -48,7 +48,7 @@ The percentages are how often each [game mode](Game-Modes) or an allied Commande
 
 ### Reading the table
 
-- **Economy.** An enemy's economy is the starting economy plus the growth for every system it sits from your start, then varied by up to 10% either way. An economy of 1.0 is yours. At each distance where the reinforcement count ticks up, that system's economy drops back by one growth step, never more, and never below the starting economy, so a new army arrives with a little less to spend. Uber ignores all of this and gives every enemy a flat ×10.
+- **Economy.** An enemy's economy is the starting economy plus the growth for every system it sits from your start, then varied by up to 10% either way. An economy of 1.0 is yours. At each distance where the reinforcement count ticks up, that system's economy drops back by one growth step, never more, and never below the starting economy, so a new army arrives with a little less to spend. Uber has no growth: every enemy's economy is between ×10 and ×11.
 - **Reinforcements.** The number of armies in a system is the minimum plus one for every so many systems of distance. With one player, "3" adds an army at distances 3, 6, 8, 11, and 13, about one every two and a half systems. "3, faster ramp" adds one at 3, 5, 7, 9, and 11, one every two systems. In co-op both the minimum and the rate are multiplied by the player count.
 - **AI tech.** An enemy holds one [AI Tech](AI-Tech) buff for every two systems of distance, less the tier's delay. Diamond and Uber start counting immediately.
 - **Bosses** use the economy and AI tech of the farthest system in the galaxy, whatever their own distance.
@@ -63,7 +63,7 @@ Difficulty never touches your Sub Commanders. [Commander and Sub Commander Tech]
 
 ## Custom
 
-Select Custom and the AI Settings column beside the dropdown becomes editable. Its tooltip on a named tier explains that the column shows what the tier sets; only Custom lets you change it.
+Select Custom and the AI Settings column beside the dropdown becomes editable. On a named tier the column shows what that tier sets.
 
 | Control                | Tooltip                                                                                     | Options                                                                                                                                                             |
 | ---------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
