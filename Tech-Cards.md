@@ -2,15 +2,15 @@
 
 Tech cards are the upgrades a war offers you as you explore. This page explains how offers work and defines the terms every card page uses. The cards themselves are listed by kind:
 
-| Page                                                                 | What it covers                                                                                                                                                  | Cards |
-| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
-| [Loadouts](Loadouts)                                                 | The starting hand you pick before a war                                                                                                                         | 23    |
-| [Unlock Tech](Unlock-Tech)                                           | Cards that add units, structures, or whole trees                                                                                                                | 15    |
-| [Stat Tech](Stat-Tech)                                               | Combat, Armor, Engine, Ammunition, Fabrication, energy, titan, and cooldown cards, plus Anti- Ammo cards, Protocols, game-mode cards, and Structure Engine Tech | 70    |
-| [Upgrade Tech](Upgrade-Tech)                                         | One card per unit that changes how that unit works                                                                                                              | 117   |
-| [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech) | Cards that change your Commander, and the Sub Commander card                                                                                                    | 6     |
+| Page                                                                 | What it covers                                                                                                                                                  | Cards                           |
+| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| [Loadouts](Loadouts)                                                 | The starting hand you pick before a war                                                                                                                         | 23                              |
+| [Unlock Tech](Unlock-Tech)                                           | Cards that add units, structures, or whole trees                                                                                                                | 15                              |
+| [Stat Tech](Stat-Tech)                                               | Combat, Armor, Engine, Ammunition, Fabrication, energy, titan, and cooldown cards, plus Anti- Ammo cards, Protocols, game-mode cards, and Structure Engine Tech | 70                              |
+| [Upgrade Tech](Upgrade-Tech)                                         | One card per unit that changes how that unit works                                                                                                              | 117 (118 from the next release) |
+| [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech) | Cards that change your Commander, and the Sub Commander card                                                                                                    | 6                               |
 
-Additional Data Bank, described below, is the 232nd card.
+Additional Data Bank, described below, is the 232nd card (the 233rd from the next release).
 
 ## Decks
 

@@ -13,7 +13,7 @@ Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TIT
 - **Planetary Intelligence** on the galaxy map: threat, tech, modes, factions, and personalities before you commit. See [Planetary Intelligence](Planetary-Intelligence).
 - **Every game mode**: Bounties, Land Anywhere, Sudden Death, and Eradicate, plus FFA systems, allied Commanders, and bosses with shared armies. See [Game Modes](Game-Modes).
 - **Eight game options** including Hardcore and Unique Races. See [Game Options](Game-Options).
-- **232 cards**: 23 loadouts and over 150 new tech cards, with the base game's card errors fixed. See [Tech Cards](Tech-Cards).
+- **232 cards** (233 from the next release): 23 loadouts and over 150 new tech cards, with the base game's card errors fixed. See [Tech Cards](Tech-Cards).
 - **A guaranteed loadout to unlock every war**, defended by The Guardians, who turn your own technology against you. See [Loadouts](Loadouts).
 - **Co-op** for every feature, including per-player loadouts, tech, and races. See [Co-op](Co-op).
 - **Races**: play as, and against, Legion, Bugs, and Exiles, with Second Wave, Section 17, and Osmech units. See [Races and Add-ons](Races-and-Add-ons).
