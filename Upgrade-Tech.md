@@ -8,6 +8,7 @@ An Upgrade Tech card changes how one unit works: a new weapon, a new ability, or
 - **Every Upgrade Tech card brings its own data bank**, so it can be offered even when your inventory is full. The three Sub Commander techs are the exception and add no data bank.
 - The usual weight is 60. Naval cards are 30 when the planets are flooded and 12 when dry. Several defence and naval cards are a flat 30. Commander Upgrade Tech and the Sub Commander techs have their own rules, given in their rows.
 - **Races:** if you play Legion, Bugs, Exiles, or any other race from a server mod, the only Upgrade Tech cards you can be dealt are Commander Upgrade Tech and the three Sub Commander techs.
+- **Add-ons:** from the next release, an Upgrade Tech card changes only the unit it names, and not the add-on units matched to that unit (see [Add-ons](Races-and-Add-ons#add-ons)). For example, Holkins Upgrade Tech no longer changes Second Wave's Pounder, and its tooltip no longer lists it. Commander Upgrade Tech and the three Sub Commander techs are not affected.
 
 ## Economy structures and factory costs
 
