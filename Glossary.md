@@ -23,6 +23,7 @@ The terms this wiki uses, in alphabetical order.
 - **MLA:** the base game's own units, the race every war uses unless a race mod is installed.
 - **Personality:** how an AI Commander plays: how soon it attacks, how many fabbers it keeps, and what it builds. See [AI Brains](AI-Brains#personalities).
 - **Race:** the set of units an army builds: MLA, or Legion, Bugs, or Exiles from a server mod. See [Races and Add-ons](Races-and-Add-ons).
+- **Replicate star:** from the next release, an optional system held by a Replicate swarm, which offers cards from a pool of its own. See [Replicate Stars](Replicate-Stars).
 - **Retinue:** the Sub Commanders you field.
 - **Shared army:** one army led by several Commanders. It has more build power and more lives than an ordinary army. Bosses and contesting factions use them. See [Game Modes](Game-Modes#bosses-and-shared-armies).
 - **Sub Commander:** an AI Commander from your faction who lands beside you in every battle. See [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech#what-a-sub-commander-is).

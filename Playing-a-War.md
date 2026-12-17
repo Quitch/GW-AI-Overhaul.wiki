@@ -27,6 +27,7 @@ To give up a battle, open the in-game menu and choose Surrender. On Hardcore the
 
 - **Tech cards** add units, improve them, and add data banks to hold more cards. See [Tech Cards](Tech-Cards).
 - **Sub Commanders** come from the Sub Commander card, or two at the start with the General Commander loadout. See [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech).
+- **Replicate stars**, from the next release, offer cards that no other system deals. You never need to beat them. See [Replicate Stars](Replicate-Stars).
 - **The treasure planet** near the centre of the galaxy offers a new loadout for future wars, but its defenders fight with all of your tech. See [Loadouts](Loadouts#the-treasure-planet-and-the-guardians).
 
 ## Winning the war

@@ -13,8 +13,9 @@ Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TIT
 - **Planetary Intelligence** on the galaxy map: threat, tech, modes, factions, and personalities before you commit. See [Planetary Intelligence](Planetary-Intelligence).
 - **Every game mode**: Bounties, Land Anywhere, Sudden Death, and Eradicate, plus FFA systems, allied Commanders, and bosses with shared armies. See [Game Modes](Game-Modes).
 - **Eight game options** including Hardcore and Unique Races. See [Game Options](Game-Options).
-- **232 cards** (233 from the next release): 23 loadouts and over 150 new tech cards, with the base game's card errors fixed. See [Tech Cards](Tech-Cards).
+- **232 cards** (241 from the next release): 23 loadouts and over 150 new tech cards, with the base game's card errors fixed. See [Tech Cards](Tech-Cards).
 - **A guaranteed loadout to unlock every war**, defended by The Guardians, who turn your own technology against you. See [Loadouts](Loadouts).
+- **Replicate stars**, from the next release: with the Replicate AI mod, optional systems held by a Replicate swarm at a boss's strength, which offer eight cards found nowhere else. See [Replicate Stars](Replicate-Stars).
 - **Co-op** for every feature, including per-player loadouts, tech, and races. See [Co-op](Co-op).
 - **Races**: play as, and against, Legion, Bugs, and Exiles, with Second Wave, Section 17, and Osmech units. See [Races and Add-ons](Races-and-Add-ons).
 - The biggest planetary systems unlocked, and the classic pre-release systems alongside the TITANS ones.
@@ -27,7 +28,7 @@ Install the mod through the in-game [Community Mods](https://steamcommunity.com/
 
 - Getting started: [Setting Up a War](Setting-Up-a-War), [Playing a War](Playing-a-War), [Glossary](Glossary)
 - Setting up a war: [Factions](Factions), [Difficulty](Difficulty), [AI Brains](AI-Brains), [Game Options](Game-Options)
-- Playing a war: [Planetary Intelligence](Planetary-Intelligence), [Game Modes](Game-Modes), [AI Tech](AI-Tech)
+- Playing a war: [Planetary Intelligence](Planetary-Intelligence), [Game Modes](Game-Modes), [AI Tech](AI-Tech), [Replicate Stars](Replicate-Stars)
 - Tech cards: [Tech Cards](Tech-Cards), [Loadouts](Loadouts), [Unlock Tech](Unlock-Tech), [Stat Tech](Stat-Tech), [Upgrade Tech](Upgrade-Tech), [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech)
 - Co-op and races: [Co-op](Co-op), [Races and Add-ons](Races-and-Add-ons)
 - Help: [FAQ](FAQ)

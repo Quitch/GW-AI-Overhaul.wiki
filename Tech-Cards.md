@@ -9,8 +9,9 @@ Tech cards are the upgrades a war offers you as you explore. This page explains 
 | [Stat Tech](Stat-Tech)                                               | Combat, Armor, Engine, Ammunition, Fabrication, energy, titan, and cooldown cards, plus Anti- Ammo cards, Protocols, game-mode cards, and Structure Engine Tech | 70                              |
 | [Upgrade Tech](Upgrade-Tech)                                         | One card per unit that changes how that unit works                                                                                                              | 117 (118 from the next release) |
 | [Commander and Sub Commander Tech](Commander-and-Sub-Commander-Tech) | Cards that change your Commander, and the Sub Commander card                                                                                                    | 6                               |
+| [Replicate Stars](Replicate-Stars)                                   | The cards only a Replicate star offers                                                                                                                          | 8 from the next release         |
 
-Additional Data Bank, described below, is the 232nd card (the 233rd from the next release).
+Additional Data Bank, described below, is the 232nd card (the 241st from the next release).
 
 ## Decks
 
@@ -26,6 +27,7 @@ Galactic War Overhaul is the default and the last deck you used is remembered. O
 - Exploring an enemy system offers three cards.
 - When every data bank is full you are offered a fourth card, and that card is always Additional Data Bank, so a full hand can still grow.
 - Lucky Commander adds one more card to every offer.
+- From the next release, a [Replicate star](Replicate-Stars) offers cards from a pool of its own instead, and its offer cannot be rerolled.
 - **Available Tech** is a card pre-dealt to each enemy system you can move to. It appears in the [Planetary Intelligence](Planetary-Intelligence) panel and joins the offer when you explore that system. It is re-dealt every turn as your inventory changes, and it is never Additional Data Bank. The Static Tech [game option](Game-Options) freezes it.
 - An offer never repeats a card you already hold, and never offers the same card twice. In co-op, players with separate tech may hold copies of each other's cards.
 - **Reroll Tech** (tooltip "Reroll the data caches but get offered one less.") deals the offer again with one card fewer. You can reroll down to a single card, after which the button reads **Dismiss Tech**. Rerolls reset every turn. A loadout offer on the treasure planet cannot be rerolled. In co-op a viewer's reroll goes through the host, and viewers see "Host Choosing Tech" while the host decides.
@@ -35,11 +37,11 @@ Galactic War Overhaul is the default and the last deck you used is remembered. O
 
 A data bank is a place in your inventory that holds one card. Every war starts with four. Your loadout sits in its own fifth bank, which no other card can use.
 
-| Name                 | Description                               | Effect                                                                                                              | Requires | Weight                                                                                                                     |
-| -------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Additional Data Bank | "Adds a new slot for another technology." | One more data bank. It is the only tech that adds data banks on its own, and it is never a system's Available Tech. | none     | 100,000 when every data bank is full. Otherwise 300 with one empty bank, 200 with two, 100 with three, and never below 25. |
+| Name                 | Description                               | Effect                                                                                                                           | Requires | Weight                                                                                                                     |
+| -------------------- | ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Additional Data Bank | "Adds a new slot for another technology." | One more data bank. It is the only tech in the decks that adds data banks on its own, and it is never a system's Available Tech. | none     | 100,000 when every data bank is full. Otherwise 300 with one empty bank, 200 with two, 100 with three, and never below 25. |
 
-Two other things add data banks: every [Upgrade Tech](Upgrade-Tech) card brings its own bank with it (the three Sub Commander techs excepted), and being offered your own loadout again mid-war adds one (see [Loadouts](Loadouts)).
+Two other things add data banks: every [Upgrade Tech](Upgrade-Tech) card brings its own bank with it (the three Sub Commander techs excepted), and being offered your own loadout again mid-war adds one (see [Loadouts](Loadouts)). From the next release, Empty Slots from a [Replicate star](Replicate-Stars) adds data banks too.
 
 **Delete Tech** appears when you hover any card in your inventory, at any time. Deleting a loadout also removes the units it granted.
 

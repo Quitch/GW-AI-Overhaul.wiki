@@ -19,6 +19,7 @@
 - [Planetary Intelligence](Planetary-Intelligence)
 - [Game Modes](Game-Modes)
 - [AI Tech](AI-Tech)
+- [Replicate Stars](Replicate-Stars)
 
 **Tech cards**
 
