@@ -54,7 +54,7 @@ Install these through Community Mods like GWO itself.
 
 ## Supported unit mods
 
-Legion Expansion, Bugs Faction, Exiles Faction, Second Wave Expansion, Section 17 - Endgame Units, and Osmech. See [Races and Add-ons](Races-and-Add-ons).
+Legion Expansion, Bugs Faction, Exiles Faction, Replicate (with Replicate AI, from the next release), Second Wave Expansion, Section 17 - Endgame Units, and Osmech. See [Races and Add-ons](Races-and-Add-ons).
 
 ## Incompatible mods
 
