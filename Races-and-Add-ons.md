@@ -22,7 +22,7 @@ The enemy pool is every installed race plus MLA. Disable a race mod to keep it o
 | Bugs   | Bug Alpha Commander                                | Titans          | Research factories and their unlocks work as in a skirmish. Nothing is withheld beyond the MLA-only cards and loadouts. Known issue: some cards for MLA units Bugs can access are not dealt                                                                             |
 | Exiles | Maxim, Blueberry, Brainiac                         | Titans          | Exiles field no orbital unit beyond the launcher, so every orbital card is withheld, plus the MLA-only cards and loadouts. Known issue: some cards for MLA units Exiles can access are not dealt. Taurus is not offered: the current Exiles release does not include it |
 
-MLA only: Protocol: Kill-switch, Planetary Radar Tech, from the next release Self-Replicating Fabricators and Replicate Technology, every [Upgrade Tech](Upgrade-Tech) card except Commander Upgrade Tech and the three Sub Commander techs, and the Paratrooper, Nomad, and Rapid Deployment loadouts. The Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech loadouts are MLA only too.
+MLA only: Protocol: Kill-switch, Planetary Radar Tech, every [Upgrade Tech](Upgrade-Tech) card except Commander Upgrade Tech and the three Sub Commander techs, and the Paratrooper, Nomad, and Rapid Deployment loadouts. The Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech loadouts are MLA only too.
 
 From the next release, the Replicate AI mod adds Replicate, which fights only on [Replicate stars](Replicate-Stars) and as a Replicate Sub Commander. It is never a race you can play or an enemy faction's race.
 
