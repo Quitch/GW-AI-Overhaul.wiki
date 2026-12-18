@@ -23,7 +23,7 @@ A commander card's weight grows with the number of Sub Commanders you field, bec
 
 ### What a Sub Commander is
 
-A Sub Commander is an AI Commander from your [faction](Factions) that lands beside you in every battle. It fights as your race and uses the ally brain you chose with the AI button (see [AI Brains](AI-Brains)). From the next release, a [Replicate star](Replicate-Stars) can offer a Replicate Sub Commander, which fights as Replicate instead, with the Titans brain whichever ally brain you chose. The General Commander loadout brings two from the start, each occupying a data bank.
+A Sub Commander is an AI Commander from your [faction](Factions) that lands beside you in every battle. It fights as your race and uses the ally brain you chose with the AI button (see [AI Brains](AI-Brains)). A [Replicate star](Replicate-Stars) can offer a Replicate Sub Commander, which fights as Replicate instead, with the Titans brain whichever ally brain you chose. The General Commander loadout brings two from the start, each occupying a data bank.
 
 Sub Commanders ignore [difficulty](Difficulty). Whatever tier you play, each one has a normal economy, poor micro, expands slowly, and runs at most four basic and three advanced fabbers. The three cards below are how you make them better. Under the Cluster faction your Sub Commanders are Angels and Colonels rather than Commanders.
 

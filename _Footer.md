@@ -1,3 +1,3 @@
 <!-- markdownlint-disable MD041 -->
 
-Documents Galactic War Overhaul 7.13.0. [Repository](https://github.com/Quitch/GW-AI-Overhaul) · [Report an issue](https://github.com/Quitch/GW-AI-Overhaul/issues)
+Documents Galactic War Overhaul 7.14.0. [Repository](https://github.com/Quitch/GW-AI-Overhaul) · [Report an issue](https://github.com/Quitch/GW-AI-Overhaul/issues)

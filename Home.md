@@ -2,7 +2,7 @@
 
 ![Galactic War Overhaul](https://raw.githubusercontent.com/wiki/Quitch/GW-AI-Overhaul/images/icon.png)
 
-Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.13.0 for players: what every setting, card, and faction does, in the game's own names and numbers.
+Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TITANS. This wiki documents version 7.14.0 for players: what every setting, card, and faction does, in the game's own names and numbers.
 
 ## What the mod changes
 
@@ -13,9 +13,9 @@ Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TIT
 - **Planetary Intelligence** on the galaxy map: threat, tech, modes, factions, and personalities before you commit. See [Planetary Intelligence](Planetary-Intelligence).
 - **Every game mode**: Bounties, Land Anywhere, Sudden Death, and Eradicate, plus FFA systems, allied Commanders, and bosses with shared armies. See [Game Modes](Game-Modes).
 - **Eight game options** including Hardcore and Unique Races. See [Game Options](Game-Options).
-- **232 cards** (241 from the next release): 23 loadouts and over 150 new tech cards, with the base game's card errors fixed. See [Tech Cards](Tech-Cards).
+- **241 cards**: 23 loadouts and over 150 new tech cards, with the base game's card errors fixed. See [Tech Cards](Tech-Cards).
 - **A guaranteed loadout to unlock every war**, defended by The Guardians, who turn your own technology against you. See [Loadouts](Loadouts).
-- **Replicate stars**, from the next release: with the Replicate AI mod, optional systems held by a Replicate swarm at a boss's strength, which offer eight cards found nowhere else. See [Replicate Stars](Replicate-Stars).
+- **Replicate stars**: with the Replicate AI mod, optional systems held by a Replicate swarm at a boss's strength, which offer eight cards found nowhere else. See [Replicate Stars](Replicate-Stars).
 - **Co-op** for every feature, including per-player loadouts, tech, and races. See [Co-op](Co-op).
 - **Races**: play as, and against, Legion, Bugs, and Exiles, with Second Wave, Section 17, and Osmech units. See [Races and Add-ons](Races-and-Add-ons).
 - The biggest planetary systems unlocked, and the classic pre-release systems alongside the TITANS ones.
@@ -49,12 +49,14 @@ Install these through Community Mods like GWO itself.
 - **Shared Systems for Galactic War**, which replaces generated systems with real maps
 - **[AI Chat](https://github.com/Quitch/ai-chat)**, whose AI allies report to you in team chat (type "report" for a status report)
 - **[Show AI Personality Names](https://github.com/Quitch/AI-Personality-Names)**, which shows each AI's personality in place of its name on the player list
-- **[Galactic War Server Mods](https://github.com/Quitch/GW-Server-Mods)**, which enables races and map packs
+- **[Queller AI](https://github.com/Quitch/Queller-AI)**, which lets Bugs and Exiles use the Queller brain (see [AI Brains](AI-Brains))
 - **[Bigger Galactic War](https://github.com/Quitch/Bigger-Galactic-War)**, which adds four larger galaxy sizes
 
 ## Supported unit mods
 
-Legion Expansion, Bugs Faction, Exiles Faction, Replicate (with Replicate AI, from the next release), Second Wave Expansion, Section 17 - Endgame Units, and Osmech. See [Races and Add-ons](Races-and-Add-ons).
+Legion Expansion, Bugs Faction, Exiles Faction, Replicate (with Replicate AI), Second Wave Expansion, Section 17 - Endgame Units, and Osmech. See [Races and Add-ons](Races-and-Add-ons).
+
+They need **[Galactic War Server Mods](https://github.com/Quitch/GW-Server-Mods)**, which also enables map packs. **[AI Bugfixes and Enhancements](https://github.com/Quitch/AI-Bugfixes)** is strongly recommended alongside them.
 
 ## Incompatible mods
 

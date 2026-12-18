@@ -4,7 +4,7 @@ A race is a unit faction from a server mod: Legion, Bugs, or Exiles. With the ri
 
 ## Requirements
 
-Races need the **GW Server Mods** mod plus the race's own server mod. Without GW Server Mods there is no Race picker and every war is MLA.
+Races need the **GW Server Mods** mod plus the race's own server mod. Without GW Server Mods there is no Race picker and every war is MLA. With Bugs or Exiles, also use the **AI Bugfixes and Enhancements** mod: without it, some of their structures cannot be built (see [Races](#races)).
 
 ## Choosing your race
 
@@ -16,15 +16,15 @@ The enemy pool is every installed race plus MLA. Disable a race mod to keep it o
 
 ## Races
 
-| Race   | Commanders                                         | Brains          | Notes                                                                                                                                                                                                                                                                   |
-| ------ | -------------------------------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Legion | Overwatch, Cyclops, Cataphract, Raptor, Quad, Tank | Titans, Queller | Every card in the Basic deck applies to Legion units. The Galactic War Overhaul deck's Upgrade Tech cards do not exist for Legion                                                                                                                                       |
-| Bugs   | Bug Alpha Commander                                | Titans          | Research factories and their unlocks work as in a skirmish. Nothing is withheld beyond the MLA-only cards and loadouts. Known issue: some cards for MLA units Bugs can access are not dealt                                                                             |
-| Exiles | Maxim, Blueberry, Brainiac                         | Titans          | Exiles field no orbital unit beyond the launcher, so every orbital card is withheld, plus the MLA-only cards and loadouts. Known issue: some cards for MLA units Exiles can access are not dealt. Taurus is not offered: the current Exiles release does not include it |
+| Race   | Commanders                                         | Brains                                                | Notes                                                                                                                                                                                                                                                                                                                                                                                       |
+| ------ | -------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Legion | Overwatch, Cyclops, Cataphract, Raptor, Quad, Tank | Titans, Queller, and Penchant                         | Every card in the Basic deck applies to Legion units. The Galactic War Overhaul deck's Upgrade Tech cards do not exist for Legion                                                                                                                                                                                                                                                           |
+| Bugs   | Bug Alpha Commander                                | Titans, Penchant, and Queller with the Queller AI mod | Research factories and their unlocks work as in a skirmish. Nothing is withheld beyond the MLA-only cards and loadouts. Without the AI Bugfixes and Enhancements mod, the Scourge Toxin Launcher cannot be built. Known issue: some cards for MLA units Bugs can access are not dealt                                                                                                       |
+| Exiles | Maxim, Blueberry, Brainiac                         | Titans, Penchant, and Queller with the Queller AI mod | Exiles field no orbital unit beyond the launcher, so every orbital card is withheld, plus the MLA-only cards and loadouts. Without the AI Bugfixes and Enhancements mod, the Ambush Turret and the Strategic Missile Launcher cannot be built. Known issue: some cards for MLA units Exiles can access are not dealt. Taurus is not offered: the current Exiles release does not include it |
 
 MLA only: Protocol: Kill-switch, Planetary Radar Tech, every [Upgrade Tech](Upgrade-Tech) card except Commander Upgrade Tech and the three Sub Commander techs, and the Paratrooper, Nomad, and Rapid Deployment loadouts. The Artillery, Space Excavation, Tactical Nuke, Planetary Excavation, and Defense Tech loadouts are MLA only too.
 
-From the next release, the Replicate AI mod adds Replicate, which fights only on [Replicate stars](Replicate-Stars) and as a Replicate Sub Commander. It is never a race you can play or an enemy faction's race.
+The Replicate AI mod adds Replicate, which fights only on [Replicate stars](Replicate-Stars) and as a Replicate Sub Commander. It is never a race you can play or an enemy faction's race.
 
 ## Add-ons
 
@@ -40,6 +40,6 @@ An add-on's units arrive with the vanilla unit of the same kind (combat units ar
 
 A war remembers the race mods and add-ons it was created with.
 
-- A missing race mod blocks Fight, and the Galactic War Overhaul panel lists it under **Missing Races**. Enable it again to continue. From the next release, this includes Replicate AI in a war with Replicate stars.
+- A missing race mod blocks Fight, and the Galactic War Overhaul panel lists it under **Missing Races**. Enable it again to continue. This includes Replicate AI in a war with Replicate stars.
 - A missing map pack blocks Fight the same way, under **Missing Map Packs**.
 - A disabled add-on shows a warning when the war is resumed. The war continues without its units.

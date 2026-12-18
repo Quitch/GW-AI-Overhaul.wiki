@@ -2,11 +2,11 @@
 
 The AI button on the war setup screen chooses which AI runs your enemies and which runs your allies, per race. Its text reads: "TITANS: base game AI / QUELLER: greater challenge at the cost of performance / PENCHANT: increased personality / CO-OP: the AI players a host adds to a co-op session / An AI that does not know a race is not offered for it. / A race switched off is not fielded by that side. The co-op switches need separate races enabled." The table has one row per installed race, starting with the race's icon, and three columns, Opponent, Co-op, and Ally. Each Opponent and Co-op cell has an ON/OFF switch that decides whether that side may field the race (see [Enemy races](Races-and-Add-ons#enemy-races)). The Co-op switches are locked until Separate races is on, and always when you play Cluster.
 
-| Brain    | Races it knows | Character                                                                                                              |
-| -------- | -------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Titans   | Every race     | The base game's AI, following the faction's unit mix and the commander's personality                                   |
-| Queller  | MLA and Legion | A harder AI that costs more processing. It fights with the faction's preferred arm and has its own behaviour in an FFA |
-| Penchant | MLA only       | The base game's AI given a distinct flavour on top of its personality                                                  |
+| Brain    | Races it knows                                                                           | Character                                                                                                              |
+| -------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Titans   | Every race                                                                               | The base game's AI, following the faction's unit mix and the commander's personality                                   |
+| Queller  | MLA and Legion, plus Bugs and Exiles while the Queller AI mod 5.28.0 or later is enabled | A harder AI that costs more processing. It fights with the faction's preferred arm and has its own behaviour in an FFA |
+| Penchant | MLA, Legion, Bugs, and Exiles                                                            | The base game's AI given a distinct flavour on top of its personality                                                  |
 
 **Opponent** is the brain your enemy factions use. **Ally** is the brain your Sub Commanders and any allied Commander use. You can pick different brains for each, and different brains for each race.
 
@@ -14,11 +14,11 @@ The AI button on the war setup screen chooses which AI runs your enemies and whi
 
 ## Queller
 
-Queller does not use the faction production shares on [Factions](Factions). Instead it takes the faction's arm: Legonis Machina tanks, Foundation air, Synchronous bots, Revenants orbital, and Cluster land. In an [FFA system](Game-Modes) it switches to its FFA behaviour. Ten personalities never appear under Queller: the eight faction specialists (Armor, Roboticist, Air Force, Navy, Grunt, Dragoon, Space Invader, and Astronaut) plus Fabber and Swarm. Sub Commander Fabber Tech is never offered while your Sub Commanders use Queller.
+Queller does not use the faction production shares on [Factions](Factions). Instead it takes the faction's arm: Legonis Machina tanks, Foundation air, Synchronous bots, Revenants orbital, and Cluster land. In an [FFA system](Game-Modes) it switches to its FFA behaviour. Ten personalities never appear under Queller: the eight faction specialists (Armor, Roboticist, Air Force, Navy, Grunt, Dragoon, Space Invader, and Astronaut) plus Fabber and Swarm. Sub Commander Fabber Tech is never offered while your Sub Commanders use Queller. A Queller AI that is alone on a planet reaches advanced tech without waiting for extra metal income, whatever its personality: a Luddite's delay when alone on a planet applies under Titans and Penchant only.
 
 ## Penchant
 
-Penchant is the Titans brain with a flavour added, shown after the personality name in [Planetary Intelligence](Planetary-Intelligence) and on the Sub Commander card. A flavour adds extra units to what the personality builds, so an "Aggressive Artillery" commander attacks early and also builds artillery.
+Penchant is the Titans brain with a flavour added, shown after the personality name in [Planetary Intelligence](Planetary-Intelligence) and on the Sub Commander card. A flavour adds extra units to what the personality builds, so an "Aggressive Artillery" commander attacks early and also builds artillery. The table names MLA's units: a Legion, Bugs, or Exiles army favours its own race's units instead. A Bugs army never has the Minelayer flavour, and an Exiles army never has Artillery, Boomer, Minelayer, or Tactical.
 
 | Flavour     | Favoured units                                                                                                                                                                                                                                          |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -76,7 +76,7 @@ Every enemy commander and Sub Commander has a personality, shown in Planetary In
 | Economist    | Reacts sooner to running out of resources and almost ignores unmet demand. At least four basic fabbers                                                                                                          |
 | Random       | Drawn each war from the faction's other personalities                                                                                                                                                           |
 
-The Cluster faction's Workers and Security use the generic personalities only. The Guardians on the treasure planet have the personality "Unknown".
+The Cluster faction's Workers and Security use the generic personalities only. The Guardians on the treasure planet and the swarm on a [Replicate star](Replicate-Stars) have the personality "Unknown".
 
 ## Modifiers
 
