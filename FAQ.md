@@ -65,7 +65,6 @@ Start from the [New Galactic War Cards](https://github.com/Quitch/New-GW-Cards) 
 - The planet list shows MLA commander icons whatever the race.
 - Some loadouts are disabled for races other than MLA because of unit dependencies.
 - Bugs and Exiles are not dealt some tech cards for MLA units they have access to.
-- Section 17's Solar Cell cannot be built by MLA commanders or fabbers. With Second Wave also active, MLA AIs keep trying to build it and can stall - this is a Section 17 bug, fixed upstream but not yet released
 
 ## Reporting a bug
 
