@@ -46,7 +46,7 @@ Name the war, then start it. [Playing a War](Playing-a-War) explains what happen
 
 - **Shared Systems for Galactic War** replaces the generated systems with real maps, and changes what System Scaling, Easy Systems, and Large Planets do. See [Game Options](Game-Options).
 - **Bigger Galactic War** adds the Vast, Gigantic, Ridiculous, and Marathon galaxy sizes.
-- **GW Server Mods** enables the Race picker, the Unique Races option, and allows Shared Systems for Galactic War to use maps with custom CSG.
+- **GW Server Mods** enables the Race picker, the Unique Races option, and allows Shared Systems for Galactic War to use maps with custom CSG. From the next release, it is [installed with GWO](Home#installation).
 
 ## Scaling Reference
 

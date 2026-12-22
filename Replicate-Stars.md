@@ -4,7 +4,7 @@ A Replicate star is an optional system held by a Replicate swarm. Winning it off
 
 ## Requirements
 
-Replicate stars need the **Replicate AI** mod, which brings the **Replicate** mod with it, and the **GW Server Mods** mod. Install them through Community Mods. Without Replicate AI a war has no Replicate stars.
+Replicate stars need the **Replicate AI** mod, which brings the **Replicate** mod with it, and the **GW Server Mods** mod. Install them through Community Mods. From the next release, GW Server Mods is [installed with GWO](Home#installation). Without Replicate AI a war has no Replicate stars.
 
 Replicate is never a race you can play, and it never appears in the Opponent column of the AI settings. It fights only on Replicate stars, and as a [Replicate Sub Commander](#the-replicate-pool).
 

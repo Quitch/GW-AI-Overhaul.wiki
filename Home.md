@@ -24,6 +24,12 @@ Galactic War Overhaul (GWO) rebuilds Galactic War in Planetary Annihilation: TIT
 
 Install the mod through the in-game [Community Mods](https://steamcommunity.com/sharedfiles/filedetails/?id=1417396826). It needs Planetary Annihilation: TITANS, and Community Mods installs its one dependency, [Mod Translations](https://github.com/Quitch/Mod-Translations), alongside it.
 
+From the next release, GWO needs three more mods, and Community Mods installs and enables them with it:
+
+- [Galactic War Server Mods](https://github.com/Quitch/GW-Server-Mods), which brings your server mods into Galactic War
+- [AI Bugfixes and Enhancements](https://github.com/Quitch/AI-Bugfixes), which fixes faults in the TITANS and Exiles AIs
+- [Queller AI](https://github.com/Quitch/Queller-AI), the Queller brain
+
 ## Pages
 
 - Getting started: [Setting Up a War](Setting-Up-a-War), [Playing a War](Playing-a-War), [Glossary](Glossary)
@@ -49,14 +55,14 @@ Install these through Community Mods like GWO itself.
 - **Shared Systems for Galactic War**, which replaces generated systems with real maps
 - **[AI Chat](https://github.com/Quitch/ai-chat)**, whose AI allies report to you in team chat (type "report" for a status report)
 - **[Show AI Personality Names](https://github.com/Quitch/AI-Personality-Names)**, which shows each AI's personality in place of its name on the player list
-- **[Queller AI](https://github.com/Quitch/Queller-AI)**, which lets Bugs and Exiles use the Queller brain (see [AI Brains](AI-Brains))
+- **[Queller AI](https://github.com/Quitch/Queller-AI)**, which lets Bugs and Exiles use the Queller brain (see [AI Brains](AI-Brains)). From the next release, it is [installed with GWO](#installation)
 - **[Bigger Galactic War](https://github.com/Quitch/Bigger-Galactic-War)**, which adds four larger galaxy sizes
 
 ## Supported unit mods
 
 Legion Expansion, Bugs Faction, Exiles Faction, Replicate (with Replicate AI), Second Wave Expansion, Section 17 - Endgame Units, and Osmech. See [Races and Add-ons](Races-and-Add-ons).
 
-They need **[Galactic War Server Mods](https://github.com/Quitch/GW-Server-Mods)**, which also enables map packs. **[AI Bugfixes and Enhancements](https://github.com/Quitch/AI-Bugfixes)** is strongly recommended alongside them.
+They need **[Galactic War Server Mods](https://github.com/Quitch/GW-Server-Mods)**, which also enables map packs. **[AI Bugfixes and Enhancements](https://github.com/Quitch/AI-Bugfixes)** is strongly recommended alongside them. From the next release, both are [installed with GWO](#installation).
 
 ## Incompatible mods
 

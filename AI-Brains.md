@@ -14,6 +14,8 @@ The AI button on the war setup screen chooses which AI runs your enemies and whi
 
 ## Queller
 
+From the next release, the Queller AI mod is [installed with GWO](Home#installation), so Bugs and Exiles can use Queller too. Keep the mod enabled.
+
 Queller does not use the faction production shares on [Factions](Factions). Instead it takes the faction's arm: Legonis Machina tanks, Foundation air, Synchronous bots, Revenants orbital, and Cluster land. In an [FFA system](Game-Modes) it switches to its FFA behaviour. Ten personalities never appear under Queller: the eight faction specialists (Armor, Roboticist, Air Force, Navy, Grunt, Dragoon, Space Invader, and Astronaut) plus Fabber and Swarm. Sub Commander Fabber Tech is never offered while your Sub Commanders use Queller. A Queller AI that is alone on a planet reaches advanced tech without waiting for extra metal income, whatever its personality: a Luddite's delay when alone on a planet applies under Titans and Penchant only.
 
 ## Penchant
