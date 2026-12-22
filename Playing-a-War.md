@@ -13,6 +13,7 @@ A war is played on the galaxy map, one system at a time. This page follows a war
 
 - Where each army lands is shuffled every battle, so a system plays differently each time you fight there. Enemy Commanders also choose at random whether to land on your planet, away from it, or anywhere.
 - Sudden Death, Eradicate, and Bounties appear on a bar above the options bar when active, for example "Sudden Death | Bounties x0.3".
+- From the next release, a small arrow on a unit's strategic icon marks a unit that tech has changed, in your army, an ally's, or an enemy's. Point at the unit to see what changed, for example "Tech: Health +50%, Damage +25%, Speed +50%". Your loadout's bonuses count as tech.
 - Your Sub Commanders and any allied Commander land with you.
 
 ## Winning and losing a battle
